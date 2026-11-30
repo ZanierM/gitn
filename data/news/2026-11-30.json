@@ -1,0 +1,1211 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T21:35:35.806Z",
+ "count": 27,
+ "stories": [
+  {
+   "id": "6558816ba1c0",
+   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+   "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.&nbsp;",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+   "source": "UN News",
+   "published": "2026-11-30T12:00:00.000Z",
+   "place": {
+    "name": "Yemen",
+    "country": "Yemen",
+    "iso": "YE",
+    "lat": 15.94,
+    "lon": 47.52,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "hunger"
+     ],
+     "P": [
+      "un",
+      "conflict"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics",
+    "migration"
+   ],
+   "terms": [
+    "Aid",
+    "Displacement",
+    "Food security"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Yemen?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 11.3,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "d8aa30646d52",
+   "title": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
+   "summary": "An excess profit tax on fossil fuels would ease pain at the pump and limit rank profiteering as oil companies rake in cash",
+   "link": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
+   "source": "The Guardian",
+   "published": "2026-11-30T11:00:59.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "fossil fuel"
+     ],
+     "E": [
+      "prices",
+      "tax",
+      "energy prices"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "resources"
+   ],
+   "terms": [
+    "Climate change",
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 10.3,
+   "alsoIn": []
+  },
+  {
+   "id": "e5e04abf5147",
+   "title": "Nature chiefs to 'remove barriers' for jobseekers",
+   "summary": "Dozens of young people are to be helped gain skills in climate and conservation roles.",
+   "link": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-30T06:05:48.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "conservation",
+      "nature"
+     ],
+     "E": [
+      "jobs"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "ecosystems",
+    "economy"
+   ],
+   "terms": [
+    "Climate change",
+    "Conservation"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Which human activities are putting pressure on this environment?"
+   ],
+   "conflict": false,
+   "score": 10,
+   "alsoIn": []
+  },
+  {
+   "id": "d4fe673d0a6e",
+   "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+   "summary": "Storm, supercharged by El Niño, expected to bring heavy rain and winds in second cyclone on west coast this week",
+   "link": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+   "source": "The Guardian",
+   "published": "2026-11-30T20:44:12.000Z",
+   "place": {
+    "name": "Los Angeles, United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 34.05,
+    "lon": -118.24,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heavy rain",
+      "storm",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "resources"
+   ],
+   "terms": [
+    "El Niño",
+    "Tropical storm"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 8.3,
+   "alsoIn": [
+    "BBC News",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "e464766325ab",
+   "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+   "summary": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-free",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+   "source": "The Guardian",
+   "published": "2026-11-30T20:54:51.000Z",
+   "place": {
+    "name": "Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -12.43,
+    "lon": 123.58,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "trade",
+      "export",
+      "labor"
+     ],
+     "P": [
+      "talks",
+      "agreement",
+      "eu"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 6.9,
+   "alsoIn": []
+  },
+  {
+   "id": "9cfdbee97803",
+   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T08:54:20.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "prices",
+      "energy prices"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 6.7,
+   "alsoIn": []
+  },
+  {
+   "id": "66683e41449f",
+   "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+   "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the&nbsp;devastating environmental toll of this year’s&nbsp;conflict in the Middle East.",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+   "source": "UN News",
+   "published": "2026-11-28T12:00:00.000Z",
+   "place": {
+    "name": "Strait of Hormuz",
+    "country": "Iran",
+    "iso": "IR",
+    "lat": 26.6,
+    "lon": 56.3,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "ocean",
+      "environment"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "Which human activities are putting pressure on this environment?"
+   ],
+   "conflict": true,
+   "score": 6.6,
+   "alsoIn": []
+  },
+  {
+   "id": "6b4a84c38aea",
+   "title": "Switzerland votes to ease strict arms export rules",
+   "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+   "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T14:09:46.000Z",
+   "place": {
+    "name": "Switzerland",
+    "country": "Switzerland",
+    "iso": "CH",
+    "lat": 46.8,
+    "lon": 8.21,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "export"
+     ],
+     "P": [
+      "vote",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "96a8d0142e2c",
+   "title": "How datacentres are driving an illegal mining rush in the Amazon ‘more devastating than gold’",
+   "summary": "As demand for tin ores pushes up prices, criminal gangs are exploiting Indigenous lands and weak regulation to profit from Brazil’s abundant cassiterite",
+   "link": "https://www.theguardian.com/global-development/2026/nov/25/tin-cassiterite-brazil-amazon-illegal-mining-datacentres-evs",
+   "source": "The Guardian",
+   "published": "2026-11-25T13:00:27.000Z",
+   "place": {
+    "name": "Amazon",
+    "country": "Brazil",
+    "iso": "BR",
+    "lat": -4,
+    "lon": -62,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "S"
+    ],
+    "why": {
+     "E": [
+      "prices",
+      "mining"
+     ],
+     "S": [
+      "indigenous"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Indigenous peoples",
+    "Natural resources"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5.9,
+   "alsoIn": []
+  },
+  {
+   "id": "878e919a6305",
+   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+   "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+   "source": "UN News",
+   "published": "2026-11-29T12:00:00.000Z",
+   "place": {
+    "name": "Gaza City, Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.52,
+    "lon": 34.45,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "workers"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "urban"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What challenges does urban growth create in Palestine?"
+   ],
+   "conflict": false,
+   "score": 5.6,
+   "alsoIn": []
+  },
+  {
+   "id": "7f35c90a1f41",
+   "title": "Why Spain's election is so important",
+   "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T08:41:47.000Z",
+   "place": {
+    "name": "Spain",
+    "country": "Spain",
+    "iso": "ES",
+    "lat": 40.37,
+    "lon": -3.57,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "import"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "eadbefcc7e08",
+   "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+   "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+   "source": "UN News",
+   "published": "2026-11-29T12:00:00.000Z",
+   "place": {
+    "name": "Tajikistan",
+    "country": "Tajikistan",
+    "iso": "TJ",
+    "lat": 38.53,
+    "lon": 71.03,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "clean water",
+      "communit"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "urban"
+   ],
+   "terms": [
+    "Water scarcity"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "What challenges does urban growth create in Tajikistan?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "0006df8d1b04",
+   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T21:25:49.000Z",
+   "place": {
+    "name": "Jeddah, Saudi Arabia",
+    "country": "Saudi Arabia",
+    "iso": "SA",
+    "lat": 21.49,
+    "lon": 39.19,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "gas",
+      "port"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": true,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "d3cc6699f3e4",
+   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-30T15:11:54.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "prices",
+      "price",
+      "energy prices"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "99a4bfc06121",
+   "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
+   "summary": "Meanwhile, Australian authorities issue heatwave warning with temperatures as high as 45C forecast",
+   "link": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
+   "source": "The Guardian",
+   "published": "2026-11-30T10:22:20.000Z",
+   "place": {
+    "name": "Amazon",
+    "country": "Brazil",
+    "iso": "BR",
+    "lat": -4,
+    "lon": -62,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "drought",
+      "heatwave",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Drought",
+    "El Niño",
+    "Extreme weather",
+    "Heatwave"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Brazil?",
+    "How could Brazil’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "4e43ece25dd2",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain",
+   "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "source": "The Guardian",
+   "published": "2026-11-28T21:47:53.000Z",
+   "place": {
+    "name": "Ecuador",
+    "country": "Ecuador",
+    "iso": "EC",
+    "lat": -1.44,
+    "lon": -78.39,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Peru"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "river",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "El Niño",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Ecuador?",
+    "How could Ecuador’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "fb66827ceb07",
+   "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+   "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+   "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-30T15:46:43.000Z",
+   "place": {
+    "name": "Spain",
+    "country": "Spain",
+    "iso": "ES",
+    "lat": 40.37,
+    "lon": -3.57,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "coal"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "Fossil fuels",
+    "Migration"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 4.6,
+   "alsoIn": []
+  },
+  {
+   "id": "0aa6813f0ab2",
+   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+   "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+   "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-30T00:20:52.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "drinking water"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Water scarcity"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "c628a95a93f8",
+   "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
+   "summary": "Four women have become the first to be granted pwo in Hawaii, a sacred role that involves steering much more than a canoe",
+   "link": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
+   "source": "The Guardian",
+   "published": "2026-11-30T12:00:54.000Z",
+   "place": {
+    "name": "Hawaii",
+    "country": "United States",
+    "iso": "US",
+    "lat": 20.8,
+    "lon": -156.3,
+    "precision": "place",
+    "confidence": 0.275,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "ocean"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "0858447cad82",
+   "title": "‘The only free thing is a bed’: hospital patients forced to pay as Malawi runs out of medicines",
+   "summary": "Poor rural families forced to find basic medical supplies as scarcity of foreign exchange paralyses healthcare provision",
+   "link": "https://www.theguardian.com/global-development/2026/nov/25/malawi-healthcare-hospitals-drug-shortage-medicines",
+   "source": "The Guardian",
+   "published": "2026-11-25T11:00:45.000Z",
+   "place": {
+    "name": "Malawi",
+    "country": "Malawi",
+    "iso": "MW",
+    "lat": -13.21,
+    "lon": 34.28,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "hospital",
+      "health",
+      "rural"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [
+    "Poverty",
+    "Rural"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Malawi?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "c2be654ed312",
+   "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+   "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft",
+   "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+   "source": "The Guardian",
+   "published": "2026-11-30T04:11:36.000Z",
+   "place": {
+    "name": "Japan",
+    "country": "Japan",
+    "iso": "JP",
+    "lat": 36.63,
+    "lon": 137.88,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "prices",
+      "copper"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Natural resources"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "c310e612e223",
+   "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+   "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+   "source": "UN News",
+   "published": "2026-11-29T12:00:00.000Z",
+   "place": {
+    "name": "Abu Dhabi, United Arab Emirates",
+    "country": "United Arab Emirates",
+    "iso": "AE",
+    "lat": 24.45,
+    "lon": 54.4,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "factories",
+      "rice",
+      "wheat"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "0717633d8f4b",
+   "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+   "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+   "source": "UN News",
+   "published": "2026-11-28T12:00:00.000Z",
+   "place": {
+    "name": "Falkland Islands",
+    "country": "Falkland Islands",
+    "iso": "FK",
+    "lat": -51.74,
+    "lon": -58.76,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Argentina"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.9,
+   "alsoIn": []
+  },
+  {
+   "id": "7ae827f2b5d8",
+   "title": "Nvidia touts new export control as Huang readies for US Congress hearings",
+   "summary": "Lawmakers set to probe reinstated tech giant CEO's affair with alleged Chinese spy later this week.",
+   "link": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T17:36:41.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.375,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "export"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "914b370acd35",
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-11-29T17:36:28.000Z",
+   "place": {
+    "name": "Greece",
+    "country": "Greece",
+    "iso": "GR",
+    "lat": 39.46,
+    "lon": 22.57,
+    "precision": "country",
+    "confidence": 0.7,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "migra"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.6,
+   "alsoIn": []
+  },
+  {
+   "id": "60044e7b0961",
+   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+   "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+   "source": "UN News",
+   "published": "2026-11-30T12:00:00.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "un",
+      "human rights"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [
+    "Human rights"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Ukraine?"
+   ],
+   "conflict": true,
+   "score": 3.4,
+   "alsoIn": []
+  },
+  {
+   "id": "1f35901325a0",
+   "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
+   "summary": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.",
+   "link": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen",
+   "source": "Al Jazeera",
+   "published": "2026-11-30T16:23:48.000Z",
+   "place": {
+    "name": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "iso": "SA",
+    "lat": 24.09,
+    "lon": 44.67,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Pakistan",
+     "Yemen"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "territor",
+      "troops",
+      "conflict"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Saudi Arabia?"
+   ],
+   "conflict": true,
+   "score": 3.1,
+   "alsoIn": []
+  }
+ ]
+}
