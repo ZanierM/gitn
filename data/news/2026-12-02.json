@@ -1,0 +1,1082 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02T06:00:02.076Z",
+ "count": 24,
+ "stories": [
+  {
+   "id": "e62517463112",
+   "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
+   "summary": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September",
+   "link": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+   "source": "The Guardian",
+   "published": "2026-12-02T03:42:01.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "labor",
+      "tax"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 8.9,
+   "alsoIn": []
+  },
+  {
+   "id": "642a10ae7ad0",
+   "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+   "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+   "source": "UN News",
+   "published": "2026-12-01T12:00:00.000Z",
+   "place": {
+    "name": "Siberia",
+    "country": "Russia",
+    "iso": "RU",
+    "lat": 62,
+    "lon": 100,
+    "precision": "place",
+    "confidence": 0.275,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "lake"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "climate",
+    "resources"
+   ],
+   "terms": [
+    "Climate change"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "Is this story about the causes of climate change, its effects, or responses to it?"
+   ],
+   "conflict": false,
+   "score": 8.8,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "c9d56ccdab5d",
+   "title": "‘All the pieces came together’: how Uruguay came to lead Latin America’s electric car boom",
+   "summary": "Even with a struggling economy and no auto industry, seven in 10 new cars in the country are electric. Green energy policies, tax breaks and a global oil shock made the sums add up",
+   "link": "https://www.theguardian.com/global-development/2026/dec/01/uruguay-green-energy-ev-car-boom-industry-latin-america",
+   "source": "The Guardian",
+   "published": "2026-12-01T13:00:01.000Z",
+   "place": {
+    "name": "Uruguay",
+    "country": "Uruguay",
+    "iso": "UY",
+    "lat": -32.79,
+    "lon": -56.03,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "industr",
+      "tax"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 7.9,
+   "alsoIn": []
+  },
+  {
+   "id": "c98d9901f084",
+   "title": "Flooding, water rescues and torrential rain as storm pummels California - in pictures",
+   "summary": "A winter storm brought exceptionally heavy rainfall and dangerous flooding to the region, inundating streets and submerging vehicles. At least one man was swept away by the water. Here are the striking images of the day",
+   "link": "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures",
+   "source": "The Guardian",
+   "published": "2026-12-01T22:51:19.000Z",
+   "place": {
+    "name": "California",
+    "country": "United States",
+    "iso": "US",
+    "lat": 37,
+    "lon": -120,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "heavy rain",
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "resources"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": [
+    "BBC News"
+   ]
+  },
+  {
+   "id": "35ec65f84581",
+   "title": "Climate protesters block Hakeem Jeffries’ office over fossil fuel bill: ‘No New Data Centers’",
+   "summary": "Bill would roll back environmental protections and make greenlighting datacenters easier, protesters say",
+   "link": "https://www.theguardian.com/us-news/2026/dec/01/hakeem-jeffries-baaja-climate-protest",
+   "source": "The Guardian",
+   "published": "2026-12-01T18:36:25.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "fossil fuel",
+      "environment"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in the places involved?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "3d6e910bfd13",
+   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+   "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T11:19:10.000Z",
+   "place": {
+    "name": "Los Angeles, United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 34.05,
+    "lon": -118.24,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "storm",
+      "earthquake"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Earthquake",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "How could United States’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "069a7622337b",
+   "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+   "summary": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
+   "link": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T04:44:15.000Z",
+   "place": {
+    "name": "Iran",
+    "country": "Iran",
+    "iso": "IR",
+    "lat": 32.53,
+    "lon": 54.44,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "export",
+      "oil",
+      "ports"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Fossil fuels",
+    "Trade"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 7.1,
+   "alsoIn": []
+  },
+  {
+   "id": "614b564ebd1c",
+   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+   "summary": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.&nbsp;",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+   "source": "UN News",
+   "published": "2026-12-01T12:00:00.000Z",
+   "place": {
+    "name": "Haiti",
+    "country": "Haiti",
+    "iso": "HT",
+    "lat": 18.93,
+    "lon": -72.68,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "migra"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Displacement",
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "e4574735bfb7",
+   "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+   "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+   "source": "UN News",
+   "published": "2026-12-01T12:00:00.000Z",
+   "place": {
+    "name": "Israel",
+    "country": "Israel",
+    "iso": "IL",
+    "lat": 31.45,
+    "lon": 35,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Lebanon"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "displac"
+     ],
+     "P": [
+      "un",
+      "human rights"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Displacement",
+    "Human rights"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "62f1af17ce05",
+   "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
+   "summary": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168911",
+   "source": "UN News",
+   "published": "2026-12-01T12:00:00.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "women",
+      "indigenous",
+      "villag"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Conservation",
+    "Indigenous peoples",
+    "Renewable energy",
+    "Rural"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "47cb2f379a95",
+   "title": "Wildfires pose high risk to a third of England’s critical infrastructure, research shows",
+   "summary": "Exclusive: Charity calls for nature-based solutions to protect roads, railways, power stations and homes",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
+   "source": "The Guardian",
+   "published": "2026-12-01T11:16:03.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "wildfire",
+      "nature"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Infrastructure",
+    "Wildfire"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United Kingdom?",
+    "How could United Kingdom’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "a0f2e92bf5b3",
+   "title": "Aletheia Casey’s A Lost Place – in pictures",
+   "summary": "The photographic artist Aletheia Casey’s debut book, A Lost Place, is a personal response to the climate emergency, inspired by the ever-present threat of the Australian bushfires that nearly destroyed her family home during the 2019-20 season.",
+   "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/02/australian-artist-aletheia-casey-a-lost-place-in-pictures",
+   "source": "The Guardian",
+   "published": "2026-12-02T00:53:48.000Z",
+   "place": {
+    "name": "Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -12.43,
+    "lon": 123.58,
+    "precision": "country",
+    "confidence": 0.15,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "bushfire"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "Wildfire"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "Is this story about the causes of climate change, its effects, or responses to it?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "4aa57ebac578",
+   "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+   "summary": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address",
+   "link": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+   "source": "The Guardian",
+   "published": "2026-12-01T07:30:16.000Z",
+   "place": {
+    "name": "Delhi, India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 28.65,
+    "lon": 77.23,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "pollution"
+     ],
+     "S": [
+      "health"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [
+    "Mitigation",
+    "Pollution"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in India?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "b4b28463e7ba",
+   "title": "UN migration agency ends support for US deportees sent to Cameroon",
+   "summary": "IOM says Cameroon's government has failed to meet 'basic rights and conditions' for people deported by the US.",
+   "link": "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon",
+   "source": "Al Jazeera",
+   "published": "2026-12-02T01:04:56.000Z",
+   "place": {
+    "name": "Cameroon",
+    "country": "Cameroon",
+    "iso": "CM",
+    "lat": 5.68,
+    "lon": 12.73,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "migra"
+     ],
+     "P": [
+      "government",
+      "un"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 5.7,
+   "alsoIn": [
+    "BBC News"
+   ]
+  },
+  {
+   "id": "bc4c316fa31c",
+   "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+   "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’",
+   "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+   "source": "The Guardian",
+   "published": "2026-12-01T14:50:35.000Z",
+   "place": {
+    "name": "Beijing, China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 39.91,
+    "lon": 116.4,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "E"
+    ],
+    "why": {
+     "P": [
+      "talks",
+      "un"
+     ],
+     "E": [
+      "import"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 5.6,
+   "alsoIn": []
+  },
+  {
+   "id": "8afb3ab581e5",
+   "title": "Access is key to ending AIDS, UN warns, in call to action",
+   "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as&nbsp;World AIDS Day is marked on 1 December.",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+   "source": "UN News",
+   "published": "2026-11-30T12:00:00.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "inequalit"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "development"
+   ],
+   "terms": [
+    "Inequality"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What does this story suggest about quality of life in the places involved?"
+   ],
+   "conflict": false,
+   "score": 5.6,
+   "alsoIn": []
+  },
+  {
+   "id": "84f5ab6f1d87",
+   "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+   "summary": "US president says he’s on ‘same wavelength’ as Gadi Eisenkot, who moves closer to replacing Netanyahu as PM",
+   "link": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+   "source": "The Guardian",
+   "published": "2026-12-01T19:30:34.000Z",
+   "place": {
+    "name": "Israel",
+    "country": "Israel",
+    "iso": "IL",
+    "lat": 31.45,
+    "lon": 35,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "En"
+    ],
+    "why": {
+     "P": [
+      "president",
+      "talks",
+      "opposition"
+     ],
+     "En": [
+      "coal"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.9,
+   "alsoIn": []
+  },
+  {
+   "id": "709269199ae0",
+   "title": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right | Mohamed Adow",
+   "summary": "Once again, developing countries were being asked to take climate action without the means to do so. The UK, uniquely, could break that deadlock",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
+   "source": "The Guardian",
+   "published": "2026-12-01T08:00:17.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "Development",
+    "Hazard"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in United Kingdom?"
+   ],
+   "conflict": false,
+   "score": 4.6,
+   "alsoIn": []
+  },
+  {
+   "id": "3bb57dd14eba",
+   "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
+   "summary": "Residents of Narva, mostly Russian speakers, say closure will make life more difficult, causing more collateral damage from war",
+   "link": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed",
+   "source": "The Guardian",
+   "published": "2026-12-01T16:23:10.000Z",
+   "place": {
+    "name": "Russia",
+    "country": "Russia",
+    "iso": "RU",
+    "lat": 58,
+    "lon": 60,
+    "precision": "country",
+    "confidence": 0.9,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "border",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "urban"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What challenges does urban growth create in Russia?"
+   ],
+   "conflict": true,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "32c219dd5943",
+   "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+   "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
+   "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+   "source": "UN News",
+   "published": "2026-11-30T12:00:00.000Z",
+   "place": {
+    "name": "New York, United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 40.71,
+    "lon": -74,
+    "precision": "place",
+    "confidence": 0.275,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "ban",
+      "treaty",
+      "un"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in United States?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "aabfb2778e38",
+   "title": "I was rescued by boat but heavy rain ruined my car",
+   "summary": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
+   "link": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T15:28:54.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heavy rain"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "26f803181209",
+   "title": "Thames Water's lenders submit last ditch rescue plan",
+   "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T10:46:08.000Z",
+   "place": {
+    "name": "Thames",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 51.5,
+    "lon": -0.5,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "debt"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "development"
+   ],
+   "terms": [
+    "Debt"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "What does this story suggest about quality of life in United Kingdom?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "a156ca07042c",
+   "title": "Ford to end car production in Germany after nearly a century",
+   "summary": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition",
+   "link": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+   "source": "The Guardian",
+   "published": "2026-12-01T12:52:57.000Z",
+   "place": {
+    "name": "Germany",
+    "country": "Germany",
+    "iso": "DE",
+    "lat": 51.03,
+    "lon": 10.35,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "ev"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "1cd2f22c09ae",
+   "title": "Heatwave descends on Australia, with mainland state temperatures to climb as high as 40s",
+   "summary": "Paramedics urge people to stay indoors as summer brings brutally hot weather across the nation",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
+   "source": "The Guardian",
+   "published": "2026-12-02T03:04:48.000Z",
+   "place": {
+    "name": "Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -12.43,
+    "lon": 123.58,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heatwave",
+      "temperature",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Extreme weather",
+    "Heatwave"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "How could Australia’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  }
+ ]
+}
