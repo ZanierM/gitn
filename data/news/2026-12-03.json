@@ -1,0 +1,1023 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T10:31:04.196Z",
+ "count": 23,
+ "stories": [
+  {
+   "id": "5875bd3e57ba",
+   "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+   "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual&nbsp;report on food and agriculture Wednesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
+   "source": "UN News",
+   "published": "2026-12-02T12:00:00.000Z",
+   "place": {
+    "name": "Mozambique",
+    "country": "Mozambique",
+    "iso": "MZ",
+    "lat": -17.2,
+    "lon": 35.6,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "Palestine"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "E",
+     "En"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "hunger"
+     ],
+     "E": [
+      "trade",
+      "farm",
+      "agricultur"
+     ],
+     "En": [
+      "flood"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "hazards",
+    "development"
+   ],
+   "terms": [
+    "Displacement",
+    "Flooding",
+    "Food security",
+    "Trade"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "What might the primary and secondary effects of this event be in Mozambique?"
+   ],
+   "conflict": false,
+   "score": 17,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "ced92de14213",
+   "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+   "summary": "Utility firm, which is struggling to avoid being taken into government control, says extreme heat adds to costs",
+   "link": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+   "source": "The Guardian",
+   "published": "2026-12-03T10:13:41.000Z",
+   "place": {
+    "name": "Thames",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 51.5,
+    "lon": -0.5,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heatwave",
+      "pollution",
+      "sewage"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "resources"
+   ],
+   "terms": [
+    "Extreme weather",
+    "Heatwave",
+    "Pollution"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United Kingdom?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 8.4,
+   "alsoIn": []
+  },
+  {
+   "id": "d5bd82ec7aee",
+   "title": "Albanese government approves largest coalmine expansion in NSW history",
+   "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+   "source": "The Guardian",
+   "published": "2026-12-03T02:29:51.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "pollution",
+      "coal"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "resources"
+   ],
+   "terms": [
+    "Climate change",
+    "Fossil fuels",
+    "Pollution"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 8,
+   "alsoIn": []
+  },
+  {
+   "id": "d541d9537aaa",
+   "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+   "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+   "source": "UN News",
+   "published": "2026-12-02T12:00:00.000Z",
+   "place": {
+    "name": "Mexico",
+    "country": "Mexico",
+    "iso": "MX",
+    "lat": 23.92,
+    "lon": -102.15,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "coast",
+      "ecosystem"
+     ],
+     "S": [
+      "children",
+      "communit"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "Ecosystem",
+    "Hazard",
+    "Adaptation"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in Mexico?"
+   ],
+   "conflict": false,
+   "score": 7.8,
+   "alsoIn": []
+  },
+  {
+   "id": "1b67b0672f26",
+   "title": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights",
+   "summary": "Millions work in Pakistan’s fields, but many remain outside labour laws and social protection, a new HRW report says.",
+   "link": "https://www.aljazeera.com/news/2026/12/3/where-do-you-go-pakistans-farm-workers-hold-economy-up-without-rights",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T09:36:05.000Z",
+   "place": {
+    "name": "Pakistan",
+    "country": "Pakistan",
+    "iso": "PK",
+    "lat": 29.88,
+    "lon": 69.17,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "workers",
+      "labour"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "51919f4c2246",
+   "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
+   "summary": "Environmentalists say aid to negotiations text ahead of next year’s global talks excludes ‘vast majority of plastics’",
+   "link": "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
+   "source": "The Guardian",
+   "published": "2026-12-02T11:26:53.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "plastic",
+      "environment"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Aid",
+    "Plastic pollution"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in United States?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "0e3618b67b72",
+   "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+   "summary": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
+   "link": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-01T20:00:58.000Z",
+   "place": {
+    "name": "California",
+    "country": "United States",
+    "iso": "US",
+    "lat": 37,
+    "lon": -120,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "storm",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "How could United States’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 7,
+   "alsoIn": []
+  },
+  {
+   "id": "36e37d814687",
+   "title": "Meet the people working to save NI's coastline from climate change",
+   "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+   "link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T00:01:49.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "sea level",
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "Sea level rise"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in United Kingdom?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "6344dbaa9914",
+   "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+   "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres&nbsp;said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.&nbsp;",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+   "source": "UN News",
+   "published": "2026-12-02T12:00:00.000Z",
+   "place": {
+    "name": "Horn of Africa",
+    "country": "Somalia",
+    "iso": "SO",
+    "lat": 8,
+    "lon": 45,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "famine",
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Famine"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Somalia?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.5,
+   "alsoIn": []
+  },
+  {
+   "id": "89925426db8e",
+   "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T09:25:15.000Z",
+   "place": {
+    "name": "Botswana",
+    "country": "Botswana",
+    "iso": "BW",
+    "lat": -22.17,
+    "lon": 23.81,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "invest"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Population growth"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 6.5,
+   "alsoIn": []
+  },
+  {
+   "id": "26a7152fa016",
+   "title": "Record-breaking El Niño pushes global temperatures to new heights",
+   "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+   "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T09:49:12.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "el niño",
+      "temperature"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "geopolitics"
+   ],
+   "terms": [
+    "Climate change",
+    "El Niño"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "7024ad504082",
+   "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+   "summary": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
+   "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T09:21:16.000Z",
+   "place": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.9,
+    "lon": 35.2,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "storm",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Palestine?",
+    "How could Palestine’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "006f82d11baf",
+   "title": "'I'm on a low income - this economy's like a bin fire'",
+   "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T06:39:10.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "budget"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "115d1915b4cc",
+   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+   "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T00:52:38.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "E"
+    ],
+    "why": {
+     "S": [
+      "hospital",
+      "schools"
+     ],
+     "E": [
+      "firms",
+      "infrastructure"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [
+    "Infrastructure"
+   ],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in the places involved and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "b8831d67cec8",
+   "title": "Is the US economy too dependent on AI?",
+   "summary": "Jensen Huang’s return to Nvidia sent shares soaring and exposed how much US growth now relies on the AI investment boom.",
+   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
+   "source": "Al Jazeera",
+   "published": "2026-12-03T08:33:47.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "invest",
+      "shares"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "fdb657f394d4",
+   "title": "Rubio warns Ukraine war risks spreading into other countries",
+   "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-02T23:41:16.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "summit",
+      "nato",
+      "territor"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Ukraine?"
+   ],
+   "conflict": true,
+   "score": 4.5,
+   "alsoIn": []
+  },
+  {
+   "id": "b38e9e16f5c3",
+   "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+   "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan",
+   "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+   "source": "The Guardian",
+   "published": "2026-12-02T16:56:00.000Z",
+   "place": {
+    "name": "Abu Dhabi, United Arab Emirates",
+    "country": "United Arab Emirates",
+    "iso": "AE",
+    "lat": 24.45,
+    "lon": 54.4,
+    "precision": "place",
+    "confidence": 1,
+    "also": [
+     "Sudan"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "un",
+      "ceasefire",
+      "alliance"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in United Arab Emirates?"
+   ],
+   "conflict": true,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "c16909f591f8",
+   "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+   "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence",
+   "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+   "source": "The Guardian",
+   "published": "2026-12-03T02:48:06.000Z",
+   "place": {
+    "name": "Indonesia",
+    "country": "Indonesia",
+    "iso": "ID",
+    "lat": -2.5,
+    "lon": 118,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "independence"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "urban"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What challenges does urban growth create in Indonesia?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "bec0b31d3104",
+   "title": "AI boom in Europe could create as much annual pollution as Belgium",
+   "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution a year",
+   "link": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+   "source": "The Guardian",
+   "published": "2026-12-03T05:00:44.000Z",
+   "place": {
+    "name": "Belgium",
+    "country": "Belgium",
+    "iso": "BE",
+    "lat": 50.64,
+    "lon": 4.65,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "pollution"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Pollution"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "858c867616b8",
+   "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+   "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+   "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-02T00:23:36.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Ukraine?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 4.2,
+   "alsoIn": []
+  },
+  {
+   "id": "c6808d321539",
+   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-03T07:12:58.000Z",
+   "place": {
+    "name": "Israel",
+    "country": "Israel",
+    "iso": "IL",
+    "lat": 31.45,
+    "lon": 35,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": [
+     "Iran",
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "prices"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Israel?"
+   ],
+   "conflict": false,
+   "score": 4.2,
+   "alsoIn": []
+  },
+  {
+   "id": "53af4e344460",
+   "title": "Why Norway’s retailers are picking up the tab for coastal cleanups in one of the most remote places in the world",
+   "summary": "The job of removing tonnes of plastic waste is being paid for by plastic bag sales. But does the scheme work?",
+   "link": "https://www.theguardian.com/environment/2026/dec/03/why-norways-retailers-are-picking-up-the-tab-for-coastal-cleanups-in-one-of-the-most-remote-places-in-the-world",
+   "source": "The Guardian",
+   "published": "2026-12-03T10:00:47.000Z",
+   "place": {
+    "name": "Norway",
+    "country": "Norway",
+    "iso": "NO",
+    "lat": 61.5,
+    "lon": 9.5,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "plastic",
+      "coast"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [
+    "Plastic pollution"
+   ],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in Norway and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "29efdf179c47",
+   "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+   "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede",
+   "link": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+   "source": "The Guardian",
+   "published": "2026-12-02T04:11:43.000Z",
+   "place": {
+    "name": "Papua New Guinea",
+    "country": "Papua New Guinea",
+    "iso": "PG",
+    "lat": -6.6,
+    "lon": 144.23,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "referendum",
+      "vote",
+      "independence"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Papua New Guinea?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  }
+ ]
+}
