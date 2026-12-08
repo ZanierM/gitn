@@ -1,0 +1,1087 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T20:42:50.715Z",
+ "count": 24,
+ "stories": [
+  {
+   "id": "793222b59871",
+   "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+   "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+   "source": "UN News",
+   "published": "2026-12-07T12:00:00.000Z",
+   "place": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.9,
+    "lon": 35.2,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Sudan",
+     "Yemen"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "En"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "hunger",
+      "humanitarian"
+     ],
+     "En": [
+      "heavy rain"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "hazards",
+    "migration"
+   ],
+   "terms": [
+    "Displacement",
+    "Flooding",
+    "Food security",
+    "Humanitarian crisis"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Palestine?",
+    "What might the primary and secondary effects of this event be in Palestine?"
+   ],
+   "conflict": true,
+   "score": 12.7,
+   "alsoIn": []
+  },
+  {
+   "id": "12b68c3b6cc4",
+   "title": "Pakistan’s desert communities face a deepening climate crisis",
+   "summary": "Nearly 90% of crops in drought-hit areas of Pakistan’s Tharparkar have failed.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T18:09:05.000Z",
+   "place": {
+    "name": "Pakistan",
+    "country": "Pakistan",
+    "iso": "PK",
+    "lat": 29.88,
+    "lon": 69.17,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "drought"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "climate",
+    "ecosystems"
+   ],
+   "terms": [
+    "Climate change",
+    "Drought"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Pakistan?",
+    "Is this story about the causes of climate change, its effects, or responses to it?"
+   ],
+   "conflict": false,
+   "score": 9.5,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "e1a2510facf1",
+   "title": "Aiming Higher initiative increases education opportunities for young refugees",
+   "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+   "source": "UN News",
+   "published": "2026-12-08T12:00:00.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee",
+      "education"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What does this story suggest about quality of life in the places involved?"
+   ],
+   "conflict": false,
+   "score": 8.5,
+   "alsoIn": []
+  },
+  {
+   "id": "4b45c2183ead",
+   "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
+   "summary": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+   "source": "The Guardian",
+   "published": "2026-12-08T08:00:54.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "clean energy"
+     ],
+     "S": [
+      "schools"
+     ],
+     "E": [
+      "tax",
+      "invest"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Renewable energy"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 8.2,
+   "alsoIn": []
+  },
+  {
+   "id": "d556133eb739",
+   "title": "Labour’s Rosebank rebels should obsess about EVs instead | Nils Pratley",
+   "summary": "Plans to water down cuts in one of UK’s top sources of domestic carbon emissions should prompt roar of protest",
+   "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
+   "source": "The Guardian",
+   "published": "2026-12-08T06:00:52.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "carbon",
+      "emission",
+      "evs"
+     ],
+     "E": [
+      "labour"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "resources"
+   ],
+   "terms": [
+    "Carbon emissions"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": true,
+   "score": 8,
+   "alsoIn": []
+  },
+  {
+   "id": "b7472c64d49e",
+   "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+   "summary": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers.",
+   "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T16:53:12.000Z",
+   "place": {
+    "name": "Democratic Republic of the Congo",
+    "country": "Democratic Republic of the Congo",
+    "iso": "CD",
+    "lat": -2.87,
+    "lon": 23.64,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "outbreak",
+      "health"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Displacement"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Democratic Republic of the Congo?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": true,
+   "score": 7.7,
+   "alsoIn": []
+  },
+  {
+   "id": "94f6e8c188c6",
+   "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+   "summary": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
+   "link": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T15:51:59.000Z",
+   "place": {
+    "name": "Iran",
+    "country": "Iran",
+    "iso": "IR",
+    "lat": 32.53,
+    "lon": 54.44,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "export",
+      "prices",
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics",
+    "economy"
+   ],
+   "terms": [
+    "Fossil fuels",
+    "Sanctions",
+    "Trade"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7.6,
+   "alsoIn": []
+  },
+  {
+   "id": "cde9e69a55a8",
+   "title": "Otters returning to Welsh rivers after 50 years",
+   "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+   "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T10:51:08.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "conservation",
+      "pollution",
+      "river"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [
+    "Conservation",
+    "Pollution"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "8c45fa92f489",
+   "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
+   "summary": "Study highlights role of mosses and lichens in slowly releasing rainwater, potentially lowering flood peaks by up to 40%",
+   "link": "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+   "source": "The Guardian",
+   "published": "2026-12-08T06:00:51.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "rainforest"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "ecosystems"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United Kingdom?",
+    "Which human activities are putting pressure on this environment?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "0eea7feef4ec",
+   "title": "‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat",
+   "summary": "Industrial fleets, the climate crisis and a growing shark population have increased pressure on those seeking to make a living from the sea",
+   "link": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark",
+   "source": "The Guardian",
+   "published": "2026-12-08T12:00:38.000Z",
+   "place": {
+    "name": "Cabo Verde",
+    "country": "Cabo Verde",
+    "iso": "CV",
+    "lat": 15.08,
+    "lon": -23.64,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "migration",
+    "economy"
+   ],
+   "terms": [
+    "Climate change",
+    "Population growth"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "f95daaa7986e",
+   "title": "Nearly 4 million Syrians return home two years after political transition",
+   "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+   "source": "UN News",
+   "published": "2026-12-08T12:00:00.000Z",
+   "place": {
+    "name": "Syria",
+    "country": "Syria",
+    "iso": "SY",
+    "lat": 35.02,
+    "lon": 38.49,
+    "precision": "country",
+    "confidence": 0.15,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee",
+      "displac",
+      "humanitarian"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Displacement",
+    "Humanitarian crisis",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What does this story suggest about quality of life in Syria?"
+   ],
+   "conflict": false,
+   "score": 7.2,
+   "alsoIn": []
+  },
+  {
+   "id": "2a03c89f6977",
+   "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+   "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US",
+   "link": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+   "source": "The Guardian",
+   "published": "2026-12-06T21:51:43.000Z",
+   "place": {
+    "name": "Arkansas",
+    "country": "United States",
+    "iso": "US",
+    "lat": 34.9,
+    "lon": -92.4,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "tornado",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "ca46710c0482",
+   "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
+   "summary": "Experts say the climate crisis is fueling an unexpectedly strong weather pattern – and there’s little chance of a white Christmas",
+   "link": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
+   "source": "The Guardian",
+   "published": "2026-12-08T11:00:46.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "el niño",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "El Niño"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in United States?"
+   ],
+   "conflict": false,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "e6ed47201024",
+   "title": "India to release bulk whisky held in trade tariff row",
+   "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T11:13:22.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "trade",
+      "tariff",
+      "tax"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Tariff",
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "ba41cdbc59e4",
+   "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+   "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday. &nbsp;",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+   "source": "UN News",
+   "published": "2026-12-08T12:00:00.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "Energy security",
+    "Infrastructure"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "6f86ee018053",
+   "title": "Foreign investors return to India but its economy faces fresh challenges",
+   "summary": "Despite several emerging risks to growth, India's GDP is expected to grow in the 7-7.5% range in 2027.",
+   "link": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T00:20:08.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "gdp",
+      "invest"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "GDP"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "fc89c07ecb87",
+   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
+   "summary": "The Bipartisan American Affordablity and Jobs Act ensures neither affordability nor jobs. But it poses a colossal danger to the environment",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
+   "source": "The Guardian",
+   "published": "2026-12-08T11:00:45.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.15,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "environment"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.5,
+   "alsoIn": []
+  },
+  {
+   "id": "aaf7eebdd83a",
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T12:18:11.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "government",
+      "agreement",
+      "troops"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [
+    "Aid"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Ukraine?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": true,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "964b1e811f38",
+   "title": "German migrant organisations call for protection as far-right premier elected",
+   "summary": "AfD, which has taken power in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’",
+   "link": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+   "source": "The Guardian",
+   "published": "2026-12-08T16:25:30.000Z",
+   "place": {
+    "name": "Germany",
+    "country": "Germany",
+    "iso": "DE",
+    "lat": 51.03,
+    "lon": 10.35,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "migra",
+      "refugee",
+      "schools"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Migration",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "91bb2ef32d49",
+   "title": "Report calls for government spending transparency",
+   "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
+   "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-07T15:36:27.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "import"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "2d835844f8a3",
+   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+   "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+   "source": "UN News",
+   "published": "2026-12-08T12:00:00.000Z",
+   "place": {
+    "name": "Democratic Republic of the Congo",
+    "country": "Democratic Republic of the Congo",
+    "iso": "CD",
+    "lat": -2.87,
+    "lon": 23.64,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health",
+      "outbreak"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Democratic Republic of the Congo?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "ba0f1f2857c8",
+   "title": "China and Russia pledge closer security ties at Beijing talks",
+   "summary": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations.",
+   "link": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T17:06:10.000Z",
+   "place": {
+    "name": "Beijing, China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 39.91,
+    "lon": 116.4,
+    "precision": "place",
+    "confidence": 1,
+    "also": [
+     "Russia"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "talks",
+      "united nations",
+      "military"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in China?"
+   ],
+   "conflict": true,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "2dd5bdd45db9",
+   "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+   "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire",
+   "link": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+   "source": "The Guardian",
+   "published": "2026-12-07T16:17:37.000Z",
+   "place": {
+    "name": "Israel",
+    "country": "Israel",
+    "iso": "IL",
+    "lat": 31.45,
+    "lon": 35,
+    "precision": "country",
+    "confidence": 0.15,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "vote",
+      "opposition"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.4,
+   "alsoIn": []
+  },
+  {
+   "id": "d3ffce54da1b",
+   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-08T10:17:17.000Z",
+   "place": {
+    "name": "China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 36.76,
+    "lon": 103.35,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "E"
+    ],
+    "why": {
+     "P": [
+      "congress",
+      "agreement"
+     ],
+     "E": [
+      "company",
+      "firm"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in China and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 3.1,
+   "alsoIn": []
+  }
+ ]
+}
