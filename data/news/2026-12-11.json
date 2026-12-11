@@ -1,0 +1,1221 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T01:48:22.387Z",
+ "count": 26,
+ "stories": [
+  {
+   "id": "2af3f264848a",
+   "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+   "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+   "source": "UN News",
+   "published": "2026-12-10T12:00:00.000Z",
+   "place": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.9,
+    "lon": 35.2,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Yemen"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P",
+     "En"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "famine",
+      "humanitarian"
+     ],
+     "P": [
+      "un",
+      "territor",
+      "war"
+     ],
+     "En": [
+      "flood",
+      "heavy rain"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "development",
+    "hazards"
+   ],
+   "terms": [
+    "Displacement",
+    "Famine",
+    "Flooding",
+    "Human rights"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What does this story suggest about quality of life in Palestine?"
+   ],
+   "conflict": true,
+   "score": 16,
+   "alsoIn": []
+  },
+  {
+   "id": "001415a64991",
+   "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+   "summary": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent. Buying food is the main reason farmers give for growing opium.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+   "source": "UN News",
+   "published": "2026-12-10T12:00:00.000Z",
+   "place": {
+    "name": "Myanmar",
+    "country": "Myanmar",
+    "iso": "MM",
+    "lat": 21.15,
+    "lon": 96.49,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "poverty"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "development",
+    "migration"
+   ],
+   "terms": [
+    "Displacement",
+    "Poverty",
+    "Rural"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "What does this story suggest about quality of life in Myanmar?"
+   ],
+   "conflict": false,
+   "score": 9.5,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "e45e23c85900",
+   "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+   "summary": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIU",
+   "link": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+   "source": "The Guardian",
+   "published": "2026-12-10T13:53:57.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "drought"
+     ],
+     "E": [
+      "econom",
+      "harvest",
+      "crop"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "hazards",
+    "economy"
+   ],
+   "terms": [
+    "Drought",
+    "Extreme weather",
+    "Heatwave"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "What might the primary and secondary effects of this event be in United Kingdom?"
+   ],
+   "conflict": false,
+   "score": 9.3,
+   "alsoIn": []
+  },
+  {
+   "id": "6997c784aecd",
+   "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+   "summary": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+   "source": "UN News",
+   "published": "2026-12-10T12:00:00.000Z",
+   "place": {
+    "name": "South Sudan",
+    "country": "South Sudan",
+    "iso": "SS",
+    "lat": 7.31,
+    "lon": 30.25,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "hunger",
+      "famine"
+     ],
+     "P": [
+      "un",
+      "conflict"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "Famine",
+    "Food security"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in South Sudan?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 8.7,
+   "alsoIn": []
+  },
+  {
+   "id": "1336c22db248",
+   "title": "Chileans turn on far-right president who took power after election landslide",
+   "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts",
+   "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+   "source": "The Guardian",
+   "published": "2026-12-10T11:00:26.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E",
+     "P"
+    ],
+    "why": {
+     "En": [
+      "landslide"
+     ],
+     "E": [
+      "prices",
+      "fuel prices"
+     ],
+     "P": [
+      "president",
+      "election",
+      "poll"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "geopolitics"
+   ],
+   "terms": [
+    "Landslide"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in the places involved?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7.8,
+   "alsoIn": []
+  },
+  {
+   "id": "6000a0c3a0ee",
+   "title": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
+   "summary": "Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock",
+   "link": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+   "source": "The Guardian",
+   "published": "2026-12-10T08:00:22.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "pollut",
+      "soil"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "Pollution"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7.6,
+   "alsoIn": []
+  },
+  {
+   "id": "7846b23e5bcc",
+   "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+   "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+   "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T00:00:10.000Z",
+   "place": {
+    "name": "California",
+    "country": "United States",
+    "iso": "US",
+    "lat": 37,
+    "lon": -120,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "trade",
+      "industr"
+     ],
+     "P": [
+      "trade war"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": true,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "235d6ab9a393",
+   "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
+   "summary": "As the government embraces foreign-owned open-pit mines, Indigenous communities say SilverCorp is polluting the water – and trampling on their cultural identity",
+   "link": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
+   "source": "The Guardian",
+   "published": "2026-12-10T13:00:27.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "E",
+     "En"
+    ],
+    "why": {
+     "S": [
+      "indigenous",
+      "communit"
+     ],
+     "E": [
+      "mining",
+      "mines"
+     ],
+     "En": [
+      "pollut"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Indigenous peoples",
+    "Natural resources",
+    "Pollution"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 6.9,
+   "alsoIn": []
+  },
+  {
+   "id": "beae34792b33",
+   "title": "‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+   "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the ocean",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+   "source": "The Guardian",
+   "published": "2026-12-10T05:00:18.000Z",
+   "place": {
+    "name": "Portugal",
+    "country": "Portugal",
+    "iso": "PT",
+    "lat": 39.65,
+    "lon": -7.98,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "ocean",
+      "plastic",
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [
+    "Plastic pollution"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "e97dcdc809d9",
+   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+   "source": "UN News",
+   "published": "2026-12-09T12:00:00.000Z",
+   "place": {
+    "name": "Myanmar",
+    "country": "Myanmar",
+    "iso": "MM",
+    "lat": 21.15,
+    "lon": 96.49,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Egypt",
+     "Sudan",
+     "Yemen"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "women"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Displacement"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.7,
+   "alsoIn": []
+  },
+  {
+   "id": "26d65d221bc0",
+   "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
+   "summary": "British surgeon Goher Rahbour was among those working at Nasser hospital, which serves half of the territory’s population, when an Israeli airstrike hit in November",
+   "link": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
+   "source": "The Guardian",
+   "published": "2026-12-06T06:00:47.000Z",
+   "place": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.9,
+    "lon": 35.2,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "population",
+      "hospital"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Population growth"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 6.6,
+   "alsoIn": []
+  },
+  {
+   "id": "d3d5fd380212",
+   "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+   "summary": "Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India",
+   "link": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+   "source": "The Guardian",
+   "published": "2026-12-10T07:58:30.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.975,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "trade",
+      "jobs",
+      "invest"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 6.5,
+   "alsoIn": []
+  },
+  {
+   "id": "059e4e4e06de",
+   "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+   "summary": "For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is&nbsp;something she grew up with – and her home village still lives with it.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168977",
+   "source": "UN News",
+   "published": "2026-12-10T12:00:00.000Z",
+   "place": {
+    "name": "Abu Dhabi, United Arab Emirates",
+    "country": "United Arab Emirates",
+    "iso": "AE",
+    "lat": 24.45,
+    "lon": 54.4,
+    "precision": "place",
+    "confidence": 0.275,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "S"
+    ],
+    "why": {
+     "P": [
+      "minister",
+      "policy",
+      "un"
+     ],
+     "S": [
+      "villag"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "Rural",
+    "Water scarcity"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.4,
+   "alsoIn": []
+  },
+  {
+   "id": "f82d11ed344a",
+   "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+   "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN",
+   "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+   "source": "The Guardian",
+   "published": "2026-12-10T06:00:20.000Z",
+   "place": {
+    "name": "United Arab Emirates",
+    "country": "United Arab Emirates",
+    "iso": "AE",
+    "lat": 23.9,
+    "lon": 54.3,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Sudan"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "E"
+    ],
+    "why": {
+     "P": [
+      "diplomat",
+      "un"
+     ],
+     "E": [
+      "invest"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "a972d7d997e4",
+   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+   "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.&nbsp;&nbsp;&nbsp;",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+   "source": "UN News",
+   "published": "2026-12-09T12:00:00.000Z",
+   "place": {
+    "name": "Democratic Republic of the Congo",
+    "country": "Democratic Republic of the Congo",
+    "iso": "CD",
+    "lat": -2.87,
+    "lon": 23.64,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health",
+      "humanitarian"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Humanitarian crisis"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Democratic Republic of the Congo?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.2,
+   "alsoIn": []
+  },
+  {
+   "id": "5adb862fec7e",
+   "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+   "summary": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+   "source": "The Guardian",
+   "published": "2026-12-10T00:01:12.000Z",
+   "place": {
+    "name": "Papua New Guinea",
+    "country": "Papua New Guinea",
+    "iso": "PG",
+    "lat": -6.6,
+    "lon": 144.23,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "Fiji"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "drought",
+      "rainfall",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "development"
+   ],
+   "terms": [
+    "Drought",
+    "El Niño",
+    "Humanitarian crisis"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Papua New Guinea?",
+    "What does this story suggest about quality of life in Papua New Guinea?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "20396cf3b7a4",
+   "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+   "summary": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coast",
+   "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+   "source": "The Guardian",
+   "published": "2026-12-10T13:30:28.000Z",
+   "place": {
+    "name": "California",
+    "country": "United States",
+    "iso": "US",
+    "lat": 37,
+    "lon": -120,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "resources"
+   ],
+   "terms": [
+    "Development",
+    "Fossil fuels"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in United States?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 5.9,
+   "alsoIn": []
+  },
+  {
+   "id": "f8f84086c2be",
+   "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+   "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’",
+   "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+   "source": "The Guardian",
+   "published": "2026-12-10T12:00:27.000Z",
+   "place": {
+    "name": "Sudan",
+    "country": "Sudan",
+    "iso": "SD",
+    "lat": 15.97,
+    "lon": 29.91,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United Kingdom"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "hunger"
+     ],
+     "P": [
+      "minister",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Food security"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Sudan?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "d6e16e0c39d1",
+   "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+   "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+   "link": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T16:47:57.000Z",
+   "place": {
+    "name": "Senegal",
+    "country": "Senegal",
+    "iso": "SN",
+    "lat": 14.36,
+    "lon": -14.47,
+    "precision": "country",
+    "confidence": 0.27,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "migra",
+      "protest"
+     ],
+     "P": [
+      "government",
+      "eu"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 5.4,
+   "alsoIn": []
+  },
+  {
+   "id": "31a8bbb9d31f",
+   "title": "Protests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026",
+   "summary": "Twelve months of incredible photography, including portraits, landscapes and breaking news, hand-picked by the picture editors of Guardian Australia",
+   "link": "https://www.theguardian.com/australia-news/gallery/2026/dec/11/protests-bushfires-and-the-dolly-parton-festival-guardian-australias-best-photos-of-2026",
+   "source": "The Guardian",
+   "published": "2026-12-10T14:00:30.000Z",
+   "place": {
+    "name": "Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -12.43,
+    "lon": 123.58,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "bushfire"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Wildfire"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "How could Australia’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "79aacb0729d5",
+   "title": "Tax rebates to help councils clear up illegal waste sites",
+   "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
+   "link": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T11:10:54.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "tax",
+      "farm"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Rural"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.9,
+   "alsoIn": []
+  },
+  {
+   "id": "bd9c49ce4ff4",
+   "title": "Women in Yemen face growing hardship as war rages on",
+   "summary": "Millions of people in Yemen are enduring a humanitarian crisis as fighting escalates.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on",
+   "source": "Al Jazeera",
+   "published": "2026-12-10T20:12:28.000Z",
+   "place": {
+    "name": "Yemen",
+    "country": "Yemen",
+    "iso": "YE",
+    "lat": 15.94,
+    "lon": 47.52,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "humanitarian",
+      "women"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Humanitarian crisis"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Yemen?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "d9a4b0d3ce35",
+   "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+   "summary": "Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T00:00:00.000Z",
+   "place": {
+    "name": "Tehran, Iran",
+    "country": "Iran",
+    "iso": "IR",
+    "lat": 35.69,
+    "lon": 51.42,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "schools"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 4.6,
+   "alsoIn": []
+  },
+  {
+   "id": "e5e5cdaaafec",
+   "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+   "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T23:05:22.000Z",
+   "place": {
+    "name": "China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 36.76,
+    "lon": 103.35,
+    "precision": "country",
+    "confidence": 0.6,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "jobs",
+      "invest"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.5,
+   "alsoIn": []
+  },
+  {
+   "id": "99f33c2ef108",
+   "title": "Beyond a joke: when Caribbean neighbours lack the ‘testicular fortitude’ to stand up to the US | Kenneth Mohammed",
+   "summary": "The region should be banding together, yet Trinidad and Tobago supported the US’s inhumane embargo on Cuba in a UN vote, while other countries abstained",
+   "link": "https://www.theguardian.com/global-development/2026/dec/04/caribbean-trinidad-and-tobago-us-cuba-embargo",
+   "source": "The Guardian",
+   "published": "2026-12-04T12:00:53.000Z",
+   "place": {
+    "name": "Caribbean",
+    "country": "Jamaica",
+    "iso": "JM",
+    "lat": 16,
+    "lon": -73,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "vote",
+      "un"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Jamaica?"
+   ],
+   "conflict": false,
+   "score": 3.4,
+   "alsoIn": []
+  },
+  {
+   "id": "51c0c4bc806b",
+   "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+   "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance",
+   "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-11T01:32:51.000Z",
+   "place": {
+    "name": "Israel",
+    "country": "Israel",
+    "iso": "IL",
+    "lat": 31.45,
+    "lon": 35,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": [
+     "Ukraine",
+     "France"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "minister",
+      "election",
+      "vote"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Israel?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  }
+ ]
+}
