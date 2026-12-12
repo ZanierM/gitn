@@ -1,0 +1,914 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T01:45:41.863Z",
+ "count": 21,
+ "stories": [
+  {
+   "id": "80ba893bfda8",
+   "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+   "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+   "source": "UN News",
+   "published": "2026-12-11T12:00:00.000Z",
+   "place": {
+    "name": "Port-au-Prince, Haiti",
+    "country": "Haiti",
+    "iso": "HT",
+    "lat": 18.54,
+    "lon": -72.34,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "health",
+      "inequalit",
+      "humanitarian"
+     ],
+     "P": [
+      "un",
+      "human rights"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Human rights",
+    "Humanitarian crisis",
+    "Inequality"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Haiti?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 10.9,
+   "alsoIn": []
+  },
+  {
+   "id": "d86c2447bbc1",
+   "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+   "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+   "source": "The Guardian",
+   "published": "2026-12-11T05:39:56.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "cost-of-living",
+      "tax"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Cost of living"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 8,
+   "alsoIn": []
+  },
+  {
+   "id": "6029f52a2320",
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T13:53:36.000Z",
+   "place": {
+    "name": "Iran",
+    "country": "Iran",
+    "iso": "IR",
+    "lat": 32.53,
+    "lon": 54.44,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "price",
+      "prices",
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 7.1,
+   "alsoIn": []
+  },
+  {
+   "id": "b3bc03832a9b",
+   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+   "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia",
+   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+   "source": "The Guardian",
+   "published": "2026-12-11T09:37:53.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "cyclone",
+      "ocean"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "ecosystems"
+   ],
+   "terms": [
+    "Tropical storm"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in India?",
+    "Which human activities are putting pressure on this environment?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "0678083552b1",
+   "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+   "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution",
+   "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+   "source": "The Guardian",
+   "published": "2026-12-11T16:07:57.000Z",
+   "place": {
+    "name": "Tennessee",
+    "country": "United States",
+    "iso": "US",
+    "lat": 35.9,
+    "lon": -86.4,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "pollution"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Pollution"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5.6,
+   "alsoIn": []
+  },
+  {
+   "id": "6b10887188ba",
+   "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+   "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+   "source": "UN News",
+   "published": "2026-12-11T12:00:00.000Z",
+   "place": {
+    "name": "Democratic Republic of the Congo",
+    "country": "Democratic Republic of the Congo",
+    "iso": "CD",
+    "lat": -2.87,
+    "lon": 23.64,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "outbreak"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "migration"
+   ],
+   "terms": [
+    "Displacement"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Democratic Republic of the Congo?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": true,
+   "score": 5.5,
+   "alsoIn": []
+  },
+  {
+   "id": "2a23e6bc738a",
+   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T17:03:26.000Z",
+   "place": {
+    "name": "Maldives",
+    "country": "Maldives",
+    "iso": "MV",
+    "lat": 4.2,
+    "lon": 73.5,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Sri Lanka"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "cyclone"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding",
+    "Hazard",
+    "Tropical storm"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Maldives?",
+    "How could Maldives’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5.5,
+   "alsoIn": []
+  },
+  {
+   "id": "394c8daded9f",
+   "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
+   "summary": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worrying",
+   "link": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
+   "source": "The Guardian",
+   "published": "2026-12-11T17:16:48.000Z",
+   "place": {
+    "name": "California",
+    "country": "United States",
+    "iso": "US",
+    "lat": 37,
+    "lon": -120,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "ocean",
+      "el niño",
+      "ecosystem"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [
+    "Ecosystem",
+    "El Niño",
+    "Adaptation"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "0f4a78ef3e5e",
+   "title": "‘They want to destroy the forest’: the Nicaraguans exiled by a dictator’s violent gold rush",
+   "summary": "Armed settlers, encouraged by Daniel Ortega’s deregulation, are violently driving Indigenous people away to exploit protected lands",
+   "link": "https://www.theguardian.com/global-development/2026/dec/09/nicaragua-indigenous-people-flee-violence-mining-logging-daniel-ortega",
+   "source": "The Guardian",
+   "published": "2026-12-09T13:00:39.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "forest"
+     ],
+     "S": [
+      "indigenous"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [
+    "Indigenous peoples"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "f93a781746e1",
+   "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+   "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+   "source": "UN News",
+   "published": "2026-12-11T12:00:00.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Ukraine?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 4.7,
+   "alsoIn": []
+  },
+  {
+   "id": "a09f35e4fdf2",
+   "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+   "summary": "Plants are simply not expecting to be laser-blasted, researchers say, one of many reasons the latest tools can sharply cut toxic chemicals and costs for farmers",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+   "source": "The Guardian",
+   "published": "2026-12-10T13:00:28.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "toxic"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Pollution",
+    "Rural"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.5,
+   "alsoIn": []
+  },
+  {
+   "id": "296edf304e1b",
+   "title": "UK economy stalls in October but overall growth robust",
+   "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T10:07:51.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "8d8f2e7a212e",
+   "title": "Gatwick Airport announces £7bn investment",
+   "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+   "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T14:54:14.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "invest",
+      "airport"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "326b10e9f381",
+   "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+   "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence",
+   "link": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+   "source": "The Guardian",
+   "published": "2026-12-11T04:54:06.000Z",
+   "place": {
+    "name": "Japan",
+    "country": "Japan",
+    "iso": "JP",
+    "lat": 36.63,
+    "lon": 137.88,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "prices"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "9a74454bbf70",
+   "title": "Cubans' mental health at breaking point as US blockade bites",
+   "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T06:03:06.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.375,
+    "also": [
+     "Cuba"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "resources"
+   ],
+   "terms": [
+    "Energy security"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in United States?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 3.9,
+   "alsoIn": []
+  },
+  {
+   "id": "433d904d9fcc",
+   "title": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen",
+   "summary": "More than 400 children have been killed or injured since rebel Houthis and government forces resumed fighting",
+   "link": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
+   "source": "The Guardian",
+   "published": "2026-12-11T05:00:48.000Z",
+   "place": {
+    "name": "Yemen",
+    "country": "Yemen",
+    "iso": "YE",
+    "lat": 15.94,
+    "lon": 47.52,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "children"
+     ],
+     "P": [
+      "government",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Yemen?"
+   ],
+   "conflict": true,
+   "score": 3.9,
+   "alsoIn": []
+  },
+  {
+   "id": "5e01dc35112b",
+   "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+   "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+   "source": "The Guardian",
+   "published": "2026-12-11T11:48:18.000Z",
+   "place": {
+    "name": "Eritrea",
+    "country": "Eritrea",
+    "iso": "ER",
+    "lat": 15.36,
+    "lon": 38.85,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "migra",
+      "asylum"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Asylum seeker",
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": [
+    "BBC News"
+   ]
+  },
+  {
+   "id": "290e8a6fbac9",
+   "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+   "summary": "This blog is now closed",
+   "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-11T06:16:00.000Z",
+   "place": {
+    "name": "Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -12.43,
+    "lon": 123.58,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "tsunami"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Tsunami"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "How could Australia’s level of development affect how well it responds?"
+   ],
+   "conflict": true,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "2536a515ddce",
+   "title": "Elephants join search for Indian tiger on the loose for six days",
+   "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+   "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T09:53:36.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.7,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "wildlife"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "2bf0e569c19e",
+   "title": "Why is flooding in Gaza so bad?",
+   "summary": "BBC Verify looks at flooding in Gaza and satellite imagery showing tent camps and makeshift shelters covering the strip.",
+   "link": "https://www.bbc.co.uk/news/videos/cmx20j7kg3d5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T16:21:46.000Z",
+   "place": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.9,
+    "lon": 35.2,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Palestine?",
+    "How could Palestine’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "d4ab1e3a862e",
+   "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+   "summary": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+   "link": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability",
+   "source": "Al Jazeera",
+   "published": "2026-12-11T21:57:05.000Z",
+   "place": {
+    "name": "Canada",
+    "country": "Canada",
+    "iso": "CA",
+    "lat": 56,
+    "lon": -100,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "trade"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  }
+ ]
+}
