@@ -1,0 +1,1253 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15T05:28:19.944Z",
+ "count": 27,
+ "stories": [
+  {
+   "id": "71b39e5467af",
+   "title": "What the floods left behind: survivors in Nepal search for hope among the ruins – in pictures",
+   "summary": "In August, a catastrophic rock and ice avalanche high in the Himalayas sent flash floods of water and mud along the Nepal-Tibet border. More than 5,000 people died, entire settlements were swept away. Four months on, people remain homeless and bodies are yet to be recovered",
+   "link": "https://www.theguardian.com/global-development/gallery/2026/dec/14/what-the-floods-left-behind-survivors-in-nepal-search-for-hope-among-the-ruins-in-pictures",
+   "source": "The Guardian",
+   "published": "2026-12-14T10:00:29.000Z",
+   "place": {
+    "name": "Himalayas",
+    "country": "Nepal",
+    "iso": "NP",
+    "lat": 28.5,
+    "lon": 84,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "avalanche"
+     ],
+     "S": [
+      "homeless"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "urban",
+    "resources"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Nepal?",
+    "What challenges does urban growth create in Nepal?"
+   ],
+   "conflict": false,
+   "score": 11.3,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "fe907b3c402a",
+   "title": "Trade wars, real wars and the economics of the G20",
+   "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+   "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T15:44:55.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "trade"
+     ],
+     "P": [
+      "summit",
+      "g20",
+      "trade war"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 10.8,
+   "alsoIn": []
+  },
+  {
+   "id": "21049551ae5e",
+   "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+   "summary": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurity",
+   "link": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+   "source": "The Guardian",
+   "published": "2026-12-13T06:00:01.000Z",
+   "place": {
+    "name": "Nigeria",
+    "country": "Nigeria",
+    "iso": "NG",
+    "lat": 9.59,
+    "lon": 8.08,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "E"
+    ],
+    "why": {
+     "S": [
+      "migra",
+      "food insecurity"
+     ],
+     "E": [
+      "crop",
+      "farm"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Food security",
+    "Migration"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": false,
+   "score": 10.3,
+   "alsoIn": []
+  },
+  {
+   "id": "249060132119",
+   "title": "El Niño threatens more than 2 million children in Burundi",
+   "summary": "In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+   "source": "UN News",
+   "published": "2026-12-14T12:00:00.000Z",
+   "place": {
+    "name": "Burundi",
+    "country": "Burundi",
+    "iso": "BI",
+    "lat": -3.36,
+    "lon": 29.88,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "En"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "disease",
+      "children"
+     ],
+     "En": [
+      "flood",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "development",
+    "migration"
+   ],
+   "terms": [
+    "Displacement",
+    "El Niño",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Burundi?",
+    "What does this story suggest about quality of life in Burundi?"
+   ],
+   "conflict": false,
+   "score": 9.5,
+   "alsoIn": []
+  },
+  {
+   "id": "5ba0ec9e0f01",
+   "title": "Going days without food: Inside South Sudan’s hunger crisis",
+   "summary": "Families are surviving on wild fruits and water lilies as conflict and drought deepen the hunger crisis.",
+   "link": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis",
+   "source": "Al Jazeera",
+   "published": "2026-12-15T02:29:24.000Z",
+   "place": {
+    "name": "South Sudan",
+    "country": "South Sudan",
+    "iso": "SS",
+    "lat": 7.31,
+    "lon": 30.25,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "En"
+    ],
+    "why": {
+     "S": [
+      "hunger"
+     ],
+     "En": [
+      "drought"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "resources",
+    "hazards"
+   ],
+   "terms": [
+    "Drought",
+    "Food security"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in South Sudan?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 8.5,
+   "alsoIn": []
+  },
+  {
+   "id": "69d122c82fa1",
+   "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
+   "summary": "Climate advocates say the Bipartisan American Affordability and Jobs Act will make it easier to build US pipelines and potentially resurrect Keystone XL",
+   "link": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+   "source": "The Guardian",
+   "published": "2026-12-14T11:00:19.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.4,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "En"
+    ],
+    "why": {
+     "E": [
+      "jobs",
+      "gas"
+     ],
+     "En": [
+      "climate"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Climate change"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 8.5,
+   "alsoIn": []
+  },
+  {
+   "id": "027e2941317a",
+   "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
+   "summary": "Elon Musk-owned company wants land next to rocket launch site that is important to threatened shorebirds",
+   "link": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
+   "source": "The Guardian",
+   "published": "2026-12-14T15:47:29.000Z",
+   "place": {
+    "name": "Texas",
+    "country": "United States",
+    "iso": "US",
+    "lat": 31,
+    "lon": -99,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "wildlife"
+     ],
+     "E": [
+      "import",
+      "company"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems",
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "63a335b33e07",
+   "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+   "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels",
+   "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+   "source": "The Guardian",
+   "published": "2026-12-14T05:00:27.000Z",
+   "place": {
+    "name": "Brussels, Belgium",
+    "country": "Belgium",
+    "iso": "BE",
+    "lat": 50.85,
+    "lon": 4.35,
+    "precision": "place",
+    "confidence": 0.275,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "S"
+    ],
+    "why": {
+     "P": [
+      "summit",
+      "eu",
+      "human rights"
+     ],
+     "S": [
+      "migra"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Human rights",
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "37947dbe7fae",
+   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+   "summary": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk&nbsp;said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+   "source": "UN News",
+   "published": "2026-12-14T12:00:00.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Afghanistan",
+     "Democratic Republic of the Congo"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "health"
+     ],
+     "P": [
+      "un",
+      "war",
+      "human rights"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "development"
+   ],
+   "terms": [
+    "Human rights"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What does this story suggest about quality of life in Ukraine?"
+   ],
+   "conflict": true,
+   "score": 7,
+   "alsoIn": []
+  },
+  {
+   "id": "4714de01aa19",
+   "title": "US signs trade deals with Vietnam and India at G20",
+   "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-15T04:05:57.000Z",
+   "place": {
+    "name": "Vietnam",
+    "country": "Vietnam",
+    "iso": "VN",
+    "lat": 16.55,
+    "lon": 106.35,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "India",
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "trade",
+      "tariff",
+      "agricultur"
+     ],
+     "P": [
+      "agreement",
+      "g20"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Tariff",
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 7,
+   "alsoIn": []
+  },
+  {
+   "id": "656bd5efa0d9",
+   "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+   "summary": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+   "source": "UN News",
+   "published": "2026-12-14T12:00:00.000Z",
+   "place": {
+    "name": "Nile",
+    "country": "Egypt",
+    "iso": "EG",
+    "lat": 26,
+    "lon": 32.5,
+    "precision": "place",
+    "confidence": 1,
+    "also": [
+     "Sudan"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Displacement"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.5,
+   "alsoIn": []
+  },
+  {
+   "id": "e080e96b16ed",
+   "title": "US and India announce trade deal at G20 summit",
+   "summary": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.",
+   "link": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T21:47:25.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "trade"
+     ],
+     "P": [
+      "summit",
+      "g20"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.4,
+   "alsoIn": []
+  },
+  {
+   "id": "e13aaddb06dc",
+   "title": "New environment minister appointed to tackle climate change challenge",
+   "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+   "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T19:30:30.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "environment"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "Adaptation"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in the places involved?"
+   ],
+   "conflict": false,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "758cbdbf09a3",
+   "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+   "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+   "source": "The Guardian",
+   "published": "2026-12-15T00:39:41.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "E"
+    ],
+    "why": {
+     "S": [
+      "health",
+      "children"
+     ],
+     "E": [
+      "mine"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [
+    "Natural resources"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in the places involved?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "2bdd0f173422",
+   "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service",
+   "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "source": "The Guardian",
+   "published": "2026-12-14T09:57:54.000Z",
+   "place": {
+    "name": "Mogadishu, Somalia",
+    "country": "Somalia",
+    "iso": "SO",
+    "lat": 2.04,
+    "lon": 45.34,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "outbreak"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Somalia?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 5.1,
+   "alsoIn": []
+  },
+  {
+   "id": "88c80f0149c3",
+   "title": "Race to find survivors as dozens feared trapped in India coal mine",
+   "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+   "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T06:57:45.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "En"
+    ],
+    "why": {
+     "E": [
+      "workers",
+      "mine"
+     ],
+     "En": [
+      "coal"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels",
+    "Natural resources"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "57787548e938",
+   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T12:31:22.000Z",
+   "place": {
+    "name": "North Sea",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 56,
+    "lon": 3,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "industr",
+      "oil",
+      "gas"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": [
+    "The Guardian"
+   ]
+  },
+  {
+   "id": "cb81accc72d3",
+   "title": "Qatar’s PM says country is committed to being an investor and mediator",
+   "summary": "At the G20 summit, Qatar's PM affirmed Qatar’s commitment to its role as an international investor and mediator.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T22:30:37.000Z",
+   "place": {
+    "name": "Qatar",
+    "country": "Qatar",
+    "iso": "QA",
+    "lat": 25.3,
+    "lon": 51.18,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "invest"
+     ],
+     "P": [
+      "summit",
+      "g20"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 4.9,
+   "alsoIn": []
+  },
+  {
+   "id": "e7de6cd8265e",
+   "title": "Treating malnutrition, one child at a time in central Haiti",
+   "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+   "source": "UN News",
+   "published": "2026-12-13T12:00:00.000Z",
+   "place": {
+    "name": "Haiti",
+    "country": "Haiti",
+    "iso": "HT",
+    "lat": 18.93,
+    "lon": -72.68,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "malnutri",
+      "villag"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [
+    "Food security",
+    "Rural"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Haiti?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "05b419535a4d",
+   "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+   "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams",
+   "link": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+   "source": "The Guardian",
+   "published": "2026-12-14T13:00:52.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "pollution",
+      "river"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Pollution"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.5,
+   "alsoIn": []
+  },
+  {
+   "id": "d64c833a2478",
+   "title": "Rare species of spider found in Wales for the first time",
+   "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+   "link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-13T12:50:20.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "species"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "81ba4f0fc433",
+   "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+   "summary": "Poland’s Białowieża Forest is a reminder of the wildwood that once stretched across the continent – and so precious that parts are closed to all but scientists",
+   "link": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+   "source": "The Guardian",
+   "published": "2026-12-14T05:00:24.000Z",
+   "place": {
+    "name": "Poland",
+    "country": "Poland",
+    "iso": "PL",
+    "lat": 52.11,
+    "lon": 19.42,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "forest"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "2f5cc624fa2b",
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T15:03:43.000Z",
+   "place": {
+    "name": "China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 36.76,
+    "lon": 103.35,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "earthquake",
+      "quake",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Earthquake"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in China?",
+    "How could China’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": [
+    "The Guardian"
+   ]
+  },
+  {
+   "id": "9cfe54e076a7",
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-15T04:15:13.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "talks",
+      "g20",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Ukraine?"
+   ],
+   "conflict": true,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "b665a74f8990",
+   "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+   "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network",
+   "link": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+   "source": "The Guardian",
+   "published": "2026-12-14T19:46:47.000Z",
+   "place": {
+    "name": "Russia",
+    "country": "Russia",
+    "iso": "RU",
+    "lat": 58,
+    "lon": 60,
+    "precision": "country",
+    "confidence": 0.725,
+    "also": [
+     "United Kingdom"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "nato",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": true,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "95fcbd870549",
+   "title": "Diplomacy and Trump branding collide at G20 summit",
+   "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+   "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-14T21:38:18.000Z",
+   "place": {
+    "name": "Florida",
+    "country": "United States",
+    "iso": "US",
+    "lat": 28,
+    "lon": -82,
+    "precision": "place",
+    "confidence": 0.525,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "president",
+      "summit",
+      "g20"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in United States?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "1b1c0f16adc9",
+   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+   "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-13T20:59:41.000Z",
+   "place": {
+    "name": "Serbia",
+    "country": "Serbia",
+    "iso": "RS",
+    "lat": 44.21,
+    "lon": 20.81,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Displacement"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  }
+ ]
+}
