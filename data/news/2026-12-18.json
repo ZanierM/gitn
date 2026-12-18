@@ -1,0 +1,1065 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T15:12:25.203Z",
+ "count": 24,
+ "stories": [
+  {
+   "id": "71b39e5467af",
+   "title": "What the floods left behind: survivors in Nepal search for hope among the ruins – in pictures",
+   "summary": "In August, a catastrophic rock and ice avalanche high in the Himalayas sent flash floods of water and mud along the Nepal-Tibet border. More than 5,000 people died, entire settlements were swept away. Four months on, people remain homeless and bodies are yet to be recovered",
+   "link": "https://www.theguardian.com/global-development/gallery/2026/dec/14/what-the-floods-left-behind-survivors-in-nepal-search-for-hope-among-the-ruins-in-pictures",
+   "source": "The Guardian",
+   "published": "2026-12-14T10:00:29.000Z",
+   "place": {
+    "name": "Himalayas",
+    "country": "Nepal",
+    "iso": "NP",
+    "lat": 28.5,
+    "lon": 84,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "avalanche"
+     ],
+     "S": [
+      "homeless"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "urban",
+    "resources"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Nepal?",
+    "What challenges does urban growth create in Nepal?"
+   ],
+   "conflict": false,
+   "score": 11.3,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "705e8d6ab60b",
+   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+   "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people",
+   "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+   "source": "The Guardian",
+   "published": "2026-12-18T11:17:06.000Z",
+   "place": {
+    "name": "China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 36.76,
+    "lon": 103.35,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "rainfall",
+      "tornado",
+      "earthquake"
+     ],
+     "S": [
+      "displac"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "migration"
+   ],
+   "terms": [
+    "Displacement",
+    "Earthquake"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in China?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": false,
+   "score": 10.5,
+   "alsoIn": []
+  },
+  {
+   "id": "5cd3f9d0f946",
+   "title": "Heath's restoration to 'cut fire and flood risk'",
+   "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
+   "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-18T06:15:31.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "carbon",
+      "flood",
+      "biodiversity"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "climate",
+    "ecosystems"
+   ],
+   "terms": [
+    "Biodiversity",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in the places involved?",
+    "Is this story about the causes of climate change, its effects, or responses to it?"
+   ],
+   "conflict": false,
+   "score": 10.3,
+   "alsoIn": []
+  },
+  {
+   "id": "f3af22ff9ea8",
+   "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
+   "summary": "In this week’s newsletter: From cyber-attacks to extreme weather events, our food supply chains are at increasing risk of collapse. Our leaders are still woefully unprepared",
+   "link": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+   "source": "The Guardian",
+   "published": "2026-12-18T07:00:02.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "En"
+    ],
+    "why": {
+     "S": [
+      "food insecurity"
+     ],
+     "En": [
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Extreme weather",
+    "Food security",
+    "Supply chain"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": true,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "be369eb2d4e4",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T16:38:34.000Z",
+   "place": {
+    "name": "Ivory Coast",
+    "country": "Ivory Coast",
+    "iso": "CI",
+    "lat": 7.63,
+    "lon": -5.57,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": [
+     "Armenia",
+     "Jamaica",
+     "Somalia"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "climate"
+   ],
+   "terms": [
+    "Climate change"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "Is this story about the causes of climate change, its effects, or responses to it?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "322b73e613d4",
+   "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+   "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+   "source": "UN News",
+   "published": "2026-12-18T12:00:00.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "migra"
+     ],
+     "P": [
+      "policies",
+      "un",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 7,
+   "alsoIn": []
+  },
+  {
+   "id": "d2e7825697d8",
+   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+   "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T17:26:57.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health",
+      "housing"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "urban"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in United Kingdom?",
+    "What challenges does urban growth create in United Kingdom?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "5c279173a7a1",
+   "title": "Eight people die as floods hit Tanzania's main city",
+   "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+   "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-18T12:34:50.000Z",
+   "place": {
+    "name": "Tanzania",
+    "country": "Tanzania",
+    "iso": "TZ",
+    "lat": -6.27,
+    "lon": 34.79,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "rainfall",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "urban"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Tanzania?",
+    "What challenges does urban growth create in Tanzania?"
+   ],
+   "conflict": false,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "45803c3bd9c5",
+   "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+   "summary": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading",
+   "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+   "source": "The Guardian",
+   "published": "2026-12-18T05:33:27.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "toxic",
+      "coal"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels",
+    "Natural resources",
+    "Pollution"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "e85d103e9372",
+   "title": "'Judge me on the cost of living' says PM",
+   "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+   "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-18T06:00:23.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "cost of living",
+      "gas"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Cost of living"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5.2,
+   "alsoIn": []
+  },
+  {
+   "id": "0e5d80d0ac1f",
+   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+   "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+   "source": "UN News",
+   "published": "2026-12-17T12:00:00.000Z",
+   "place": {
+    "name": "South Sudan",
+    "country": "South Sudan",
+    "iso": "SS",
+    "lat": 7.31,
+    "lon": 30.25,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "humanitarian"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Aid",
+    "Humanitarian crisis"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in South Sudan?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 5.1,
+   "alsoIn": []
+  },
+  {
+   "id": "d764cb1952dc",
+   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+   "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T16:30:26.000Z",
+   "place": {
+    "name": "China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 36.76,
+    "lon": 103.35,
+    "precision": "country",
+    "confidence": 0.6,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "tariff"
+     ],
+     "P": [
+      "vote",
+      "ban"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Tariff"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 5.1,
+   "alsoIn": []
+  },
+  {
+   "id": "df042003b788",
+   "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+   "summary": "Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+   "source": "The Guardian",
+   "published": "2026-12-18T06:00:03.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "wildlife",
+      "river"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.5,
+   "alsoIn": []
+  },
+  {
+   "id": "2680e9dd5f18",
+   "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "summary": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon.",
+   "link": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon",
+   "source": "Al Jazeera",
+   "published": "2026-12-18T12:07:17.000Z",
+   "place": {
+    "name": "Beirut, Lebanon",
+    "country": "Lebanon",
+    "iso": "LB",
+    "lat": 33.89,
+    "lon": 35.5,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "vote",
+      "un"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Aid"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Lebanon?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 4.1,
+   "alsoIn": []
+  },
+  {
+   "id": "d64e10c4dac9",
+   "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+   "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+   "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-18T11:57:00.000Z",
+   "place": {
+    "name": "Italy",
+    "country": "Italy",
+    "iso": "IT",
+    "lat": 43.49,
+    "lon": 12.3,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "migra",
+      "women",
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "ac0cd2faf344",
+   "title": "At least 13 killed by mudslide in Peruvian Andes",
+   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T20:51:07.000Z",
+   "place": {
+    "name": "Peru",
+    "country": "Peru",
+    "iso": "PE",
+    "lat": -9.11,
+    "lon": -74.42,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "mudslide",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [
+    "El Niño",
+    "Landslide"
+   ],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in Peru and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "d83eb5efb341",
+   "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month",
+   "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+   "source": "The Guardian",
+   "published": "2026-12-18T13:22:23.000Z",
+   "place": {
+    "name": "Crimea",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 45.3,
+    "lon": 34.2,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "annex"
+     ]
+    }
+   },
+   "topics": [
+    "urban",
+    "geopolitics"
+   ],
+   "terms": [
+    "Sovereignty"
+   ],
+   "questions": [
+    "What challenges does urban growth create in Ukraine?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 3.6,
+   "alsoIn": []
+  },
+  {
+   "id": "8d909b0086dc",
+   "title": "US population grows at lowest rate since records began, as more people leave than enter",
+   "summary": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T20:30:46.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "population",
+      "census"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Migration",
+    "Population growth"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.6,
+   "alsoIn": []
+  },
+  {
+   "id": "1269c0ba4da7",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-18T08:12:12.000Z",
+   "place": {
+    "name": "Japan",
+    "country": "Japan",
+    "iso": "JP",
+    "lat": 36.63,
+    "lon": 137.88,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "interest rate",
+      "inflation"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Inflation"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "7c32c15739c3",
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T13:43:08.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "interest rate",
+      "loan"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in United Kingdom and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "1db58a591512",
+   "title": "India mine blast exposes safety lapses as death toll climbs",
+   "summary": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs",
+   "source": "Al Jazeera",
+   "published": "2026-12-18T09:45:03.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "mine"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels",
+    "Natural resources"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "eabc1dcdc9c4",
+   "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+   "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+   "source": "The Guardian",
+   "published": "2026-12-17T22:51:33.000Z",
+   "place": {
+    "name": "Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -12.43,
+    "lon": 123.58,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "marine"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": true,
+   "score": 3.2,
+   "alsoIn": []
+  },
+  {
+   "id": "5f59c0f4366a",
+   "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+   "summary": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
+   "link": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+   "source": "Al Jazeera",
+   "published": "2026-12-18T12:30:46.000Z",
+   "place": {
+    "name": "Crimea",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 45.3,
+    "lon": 34.2,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "territor",
+      "war",
+      "troops"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Ukraine?"
+   ],
+   "conflict": true,
+   "score": 3.1,
+   "alsoIn": []
+  },
+  {
+   "id": "52b21c7294e5",
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-18T00:02:50.000Z",
+   "place": {
+    "name": "Amazon",
+    "country": "Brazil",
+    "iso": "BR",
+    "lat": -4,
+    "lon": -62,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "invest"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3,
+   "alsoIn": []
+  }
+ ]
+}
