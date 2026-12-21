@@ -1,0 +1,1268 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21T18:04:48.923Z",
+ "count": 29,
+ "stories": [
+  {
+   "id": "818f42f31b64",
+   "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+   "summary": "‘Profit for purpose’ company set up in 2021 aimed to sell biodiversity and carbon credits and ecosystem services to fund projects",
+   "link": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+   "source": "The Guardian",
+   "published": "2026-12-21T16:00:39.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "carbon",
+      "biodiversity",
+      "ecosystem"
+     ],
+     "E": [
+      "jobs",
+      "firm",
+      "company"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "ecosystems",
+    "economy"
+   ],
+   "terms": [
+    "Biodiversity",
+    "Ecosystem"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Which human activities are putting pressure on this environment?"
+   ],
+   "conflict": false,
+   "score": 10.3,
+   "alsoIn": []
+  },
+  {
+   "id": "6fd07bad3550",
+   "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+   "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway",
+   "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "source": "The Guardian",
+   "published": "2026-12-21T16:32:03.000Z",
+   "place": {
+    "name": "Chile",
+    "country": "Chile",
+    "iso": "CL",
+    "lat": -33.5,
+    "lon": -70.7,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": [
+     "Peru",
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "toxic",
+      "river",
+      "environment"
+     ],
+     "E": [
+      "mine"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Natural resources",
+    "Pollution"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 8.8,
+   "alsoIn": [
+    "BBC News"
+   ]
+  },
+  {
+   "id": "04b08a885253",
+   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+   "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+   "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T12:47:35.000Z",
+   "place": {
+    "name": "Ecuador",
+    "country": "Ecuador",
+    "iso": "EC",
+    "lat": -1.44,
+    "lon": -78.39,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "river",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "El Niño",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Ecuador?",
+    "How could Ecuador’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 8,
+   "alsoIn": []
+  },
+  {
+   "id": "23292b3935c1",
+   "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
+   "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go",
+   "link": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+   "source": "The Guardian",
+   "published": "2026-12-21T13:00:36.000Z",
+   "place": {
+    "name": "Japan",
+    "country": "Japan",
+    "iso": "JP",
+    "lat": 36.63,
+    "lon": 137.88,
+    "precision": "country",
+    "confidence": 0.15,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "carbon",
+      "plastic",
+      "environment"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Carbon emissions",
+    "Plastic pollution"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in Japan?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "06bfe3792b3d",
+   "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals",
+   "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "source": "The Guardian",
+   "published": "2026-12-21T15:07:24.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.375,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "En"
+    ],
+    "why": {
+     "E": [
+      "tariff",
+      "export",
+      "industr"
+     ],
+     "En": [
+      "ev"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Tariff",
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "f54d8346bcae",
+   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+   "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+   "source": "UN News",
+   "published": "2026-12-20T12:00:00.000Z",
+   "place": {
+    "name": "Democratic Republic of the Congo",
+    "country": "Democratic Republic of the Congo",
+    "iso": "CD",
+    "lat": -2.87,
+    "lon": 23.64,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "outbreak",
+      "health",
+      "communit"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Democratic Republic of the Congo?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 6.2,
+   "alsoIn": []
+  },
+  {
+   "id": "49d88447e677",
+   "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
+   "summary": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal",
+   "link": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
+   "source": "The Guardian",
+   "published": "2026-12-21T12:00:35.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Climate change"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in the places involved?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "0ff0b91f49c9",
+   "title": "Ancient woodland purchase expands nature reserve",
+   "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-20T07:05:49.000Z",
+   "place": {
+    "name": "Kent",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 51.2,
+    "lon": 0.7,
+    "precision": "place",
+    "confidence": 0.275,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "wildlife",
+      "nature"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "a0e29c9a3479",
+   "title": "Winter storm threatens holiday travel in US",
+   "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+   "link": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T18:03:26.000Z",
+   "place": {
+    "name": "Washington, United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "storm",
+      "weather",
+      "coast"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in United States and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "bdc5f599cf08",
+   "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+   "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "source": "The Guardian",
+   "published": "2026-12-21T14:00:39.000Z",
+   "place": {
+    "name": "Tasmania",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -42,
+    "lon": 146.8,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heatwave",
+      "bushfire",
+      "temperature"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Extreme weather",
+    "Heatwave",
+    "Wildfire"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "How could Australia’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "1cb18d0a228e",
+   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities",
+   "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "source": "The Guardian",
+   "published": "2026-12-19T18:33:08.000Z",
+   "place": {
+    "name": "Ecuador",
+    "country": "Ecuador",
+    "iso": "EC",
+    "lat": -1.44,
+    "lon": -78.39,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "el niño",
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "El Niño",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Ecuador?",
+    "How could Ecuador’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "205f663dda73",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T15:54:41.000Z",
+   "place": {
+    "name": "China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 36.76,
+    "lon": 103.35,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "export"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.6,
+   "alsoIn": []
+  },
+  {
+   "id": "32c70d75fb56",
+   "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "summary": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+   "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe",
+   "source": "Al Jazeera",
+   "published": "2026-12-21T14:34:22.000Z",
+   "place": {
+    "name": "Moscow, Russia",
+    "country": "Russia",
+    "iso": "RU",
+    "lat": 55.75,
+    "lon": 37.62,
+    "precision": "place",
+    "confidence": 1,
+    "also": [
+     "Serbia"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "factory",
+      "invest"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.6,
+   "alsoIn": []
+  },
+  {
+   "id": "3f67e76cd170",
+   "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+   "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T15:23:05.000Z",
+   "place": {
+    "name": "Ontario",
+    "country": "Canada",
+    "iso": "CA",
+    "lat": 50,
+    "lon": -85,
+    "precision": "place",
+    "confidence": 0.9750000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "lake"
+     ]
+    }
+   },
+   "topics": [
+    "urban",
+    "economy"
+   ],
+   "terms": [
+    "Tourism"
+   ],
+   "questions": [
+    "What challenges does urban growth create in Canada?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 4.5,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "09c6176222c5",
+   "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
+   "summary": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them",
+   "link": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
+   "source": "The Guardian",
+   "published": "2026-12-18T11:00:08.000Z",
+   "place": {
+    "name": "Honduras",
+    "country": "Honduras",
+    "iso": "HN",
+    "lat": 14.83,
+    "lon": -86.62,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "education",
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Honduras?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "e390ab9a344c",
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+   "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say",
+   "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+   "source": "The Guardian",
+   "published": "2026-12-18T09:00:02.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee",
+      "asylum"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Asylum seeker",
+    "Migration",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "f804715ae072",
+   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T17:47:35.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "9e532a91c6f1",
+   "title": "Could bacteria found on a mango tree help clean up air pollution?",
+   "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city",
+   "link": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
+   "source": "The Guardian",
+   "published": "2026-12-21T12:00:34.000Z",
+   "place": {
+    "name": "Medellín, Colombia",
+    "country": "Colombia",
+    "iso": "CO",
+    "lat": 6.25,
+    "lon": -75.56,
+    "precision": "place",
+    "confidence": 0.525,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "pollution",
+      "pollut"
+     ]
+    }
+   },
+   "topics": [
+    "urban"
+   ],
+   "terms": [
+    "Pollution"
+   ],
+   "questions": [
+    "What challenges does urban growth create in Colombia?",
+    "How could this city become more sustainable?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "fcedd58368ca",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "source": "The Guardian",
+   "published": "2026-12-21T00:19:42.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.5,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "export"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.1,
+   "alsoIn": []
+  },
+  {
+   "id": "4a5866232e7e",
+   "title": "We're optimistic about the new Spanish government",
+   "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T00:27:51.000Z",
+   "place": {
+    "name": "Spain",
+    "country": "Spain",
+    "iso": "ES",
+    "lat": 40.37,
+    "lon": -3.57,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "880204e6a9b0",
+   "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+   "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+   "source": "The Guardian",
+   "published": "2026-12-21T06:12:59.000Z",
+   "place": {
+    "name": "Melbourne, Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -37.81,
+    "lon": 144.96,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "bushfire",
+      "temperature",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Wildfire"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "How could Australia’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "2dcb62cad8e7",
+   "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+   "summary": "Demonstrators condemn new Victoria government's plan to dump groundbreaking treaty 12 months after signing.",
+   "link": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty",
+   "source": "Al Jazeera",
+   "published": "2026-12-21T11:34:23.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "first nations"
+     ],
+     "P": [
+      "government",
+      "treaty"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [
+    "Indigenous peoples"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in the places involved?"
+   ],
+   "conflict": false,
+   "score": 3.9,
+   "alsoIn": []
+  },
+  {
+   "id": "cc1e4108ded9",
+   "title": "The killings began in Guatemala’s rural areas. Now the whole country is paying for ignoring them",
+   "summary": "Ahead of June’s polls, environmentalists and Indigenous communities say years of warnings are coming true amid assassinations, narco-violence and a broken legal system",
+   "link": "https://www.theguardian.com/global-development/2026/dec/15/the-killings-began-in-guatemalas-rural-areas-now-the-whole-country-is-paying-for-ignoring-them",
+   "source": "The Guardian",
+   "published": "2026-12-15T11:00:07.000Z",
+   "place": {
+    "name": "Guatemala",
+    "country": "Guatemala",
+    "iso": "GT",
+    "lat": 15.69,
+    "lon": -90.37,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "indigenous",
+      "rural",
+      "communit"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [
+    "Indigenous peoples",
+    "Rural"
+   ],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in Guatemala and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "77ed54e14ccf",
+   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "summary": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+   "link": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
+   "source": "Al Jazeera",
+   "published": "2026-12-21T13:40:58.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "Pakistan"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "diplomat",
+      "border"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in India?"
+   ],
+   "conflict": false,
+   "score": 3.6,
+   "alsoIn": []
+  },
+  {
+   "id": "4d3feeff38f1",
+   "title": "Storm Diane batters Spain with 20-metre waves",
+   "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions",
+   "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+   "source": "The Guardian",
+   "published": "2026-12-21T09:28:17.000Z",
+   "place": {
+    "name": "Spain",
+    "country": "Spain",
+    "iso": "ES",
+    "lat": 40.37,
+    "lon": -3.57,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "c6feca7dc963",
+   "title": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+   "summary": "Severe weather downs power lines and hampers Christmas travel, leaving crowds stranded at Seattle-Tacoma airport",
+   "link": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+   "source": "The Guardian",
+   "published": "2026-12-21T17:50:23.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heavy rain",
+      "weather"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in the places involved and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "e1815fe83d50",
+   "title": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
+   "summary": "Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwln090q5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T09:00:45.000Z",
+   "place": {
+    "name": "Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -12.43,
+    "lon": 123.58,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "government",
+      "treaty"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [
+    "Indigenous peoples"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Australia?"
+   ],
+   "conflict": false,
+   "score": 3.2,
+   "alsoIn": []
+  },
+  {
+   "id": "adbac87d7d0d",
+   "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+   "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-21T00:28:22.000Z",
+   "place": {
+    "name": "Canada",
+    "country": "Canada",
+    "iso": "CA",
+    "lat": 56,
+    "lon": -100,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3,
+   "alsoIn": []
+  },
+  {
+   "id": "36cd3b9ea20f",
+   "title": "Sudan gold mine collapse kills at least 30 people",
+   "summary": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+   "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people",
+   "source": "Al Jazeera",
+   "published": "2026-12-21T17:32:06.000Z",
+   "place": {
+    "name": "Sudan",
+    "country": "Sudan",
+    "iso": "SD",
+    "lat": 15.97,
+    "lon": 29.91,
+    "precision": "country",
+    "confidence": 0.9,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "mine",
+      "mineral",
+      "company"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Natural resources"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3,
+   "alsoIn": []
+  }
+ ]
+}
