@@ -1,0 +1,1047 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T15:55:28.713Z",
+ "count": 23,
+ "stories": [
+  {
+   "id": "42cf06b5c4d9",
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced",
+   "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "source": "The Guardian",
+   "published": "2026-12-23T14:57:51.000Z",
+   "place": {
+    "name": "Paraguay",
+    "country": "Paraguay",
+    "iso": "PY",
+    "lat": -23.21,
+    "lon": -58.44,
+    "precision": "country",
+    "confidence": 0.9,
+    "also": [
+     "Bolivia"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "el niño"
+     ],
+     "E": [
+      "workers",
+      "mine"
+     ],
+     "S": [
+      "displac"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "migration"
+   ],
+   "terms": [
+    "Displacement",
+    "El Niño",
+    "Flooding",
+    "Hazard"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Paraguay?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": false,
+   "score": 9.5,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "65eb12f4b770",
+   "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+   "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+   "source": "UN News",
+   "published": "2026-12-23T12:00:00.000Z",
+   "place": {
+    "name": "Darfur",
+    "country": "Sudan",
+    "iso": "SD",
+    "lat": 13.5,
+    "lon": 24,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "humanitarian",
+      "communit"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Aid",
+    "Displacement",
+    "Humanitarian crisis"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Sudan?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": true,
+   "score": 8.5,
+   "alsoIn": []
+  },
+  {
+   "id": "85c6c2d5e273",
+   "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
+   "summary": "A Guardian investigation has found dangerous chemicals in hair samples from vineyard staff and local residents",
+   "link": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
+   "source": "The Guardian",
+   "published": "2026-12-23T07:00:25.000Z",
+   "place": {
+    "name": "South Africa",
+    "country": "South Africa",
+    "iso": "ZA",
+    "lat": -28.97,
+    "lon": 25.19,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "workers",
+      "invest",
+      "farm"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 8.1,
+   "alsoIn": []
+  },
+  {
+   "id": "f26ce2293ff7",
+   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+   "source": "UN News",
+   "published": "2026-12-22T12:00:00.000Z",
+   "place": {
+    "name": "Democratic Republic of the Congo",
+    "country": "Democratic Republic of the Congo",
+    "iso": "CD",
+    "lat": -2.87,
+    "lon": 23.64,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "Yemen"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "development",
+    "migration"
+   ],
+   "terms": [
+    "Aid",
+    "Displacement"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What does this story suggest about quality of life in Democratic Republic of the Congo?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "0b6385d33575",
+   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+   "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River",
+   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "source": "The Guardian",
+   "published": "2026-12-23T15:37:13.000Z",
+   "place": {
+    "name": "Santiago, Chile",
+    "country": "Chile",
+    "iso": "CL",
+    "lat": -33.46,
+    "lon": -70.65,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "toxic",
+      "pollution",
+      "river"
+     ],
+     "E": [
+      "mining",
+      "copper",
+      "firm"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Natural resources",
+    "Pollution"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "a1b89af4986b",
+   "title": "Iran: Repression intensifies a year after protest crackdown",
+   "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+   "source": "UN News",
+   "published": "2026-12-23T12:00:00.000Z",
+   "place": {
+    "name": "Iran",
+    "country": "Iran",
+    "iso": "IR",
+    "lat": 32.53,
+    "lon": 54.44,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P",
+     "E"
+    ],
+    "why": {
+     "S": [
+      "protest"
+     ],
+     "P": [
+      "un",
+      "crackdown"
+     ],
+     "E": [
+      "econom"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7,
+   "alsoIn": []
+  },
+  {
+   "id": "6ad9e8df6fd7",
+   "title": "Man United’s Lammens says Forest game is ‘most important of our lives’",
+   "summary": "Manchester United goalkeeper Senne Lammens supercharges Sunday's Premier League relegation scrap with Nottingham Forest.",
+   "link": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives",
+   "source": "Al Jazeera",
+   "published": "2026-12-23T14:27:33.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "En"
+    ],
+    "why": {
+     "E": [
+      "import"
+     ],
+     "En": [
+      "forest"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems",
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 6.5,
+   "alsoIn": []
+  },
+  {
+   "id": "cb8529f90c9a",
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions",
+   "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "source": "The Guardian",
+   "published": "2026-12-23T10:23:24.000Z",
+   "place": {
+    "name": "Beijing, China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 39.91,
+    "lon": 116.4,
+    "precision": "place",
+    "confidence": 1,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "export",
+      "rare earth",
+      "mineral"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Natural resources",
+    "Trade"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "05bffbcfe3bf",
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+   "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-23T10:18:51.000Z",
+   "place": {
+    "name": "Peru",
+    "country": "Peru",
+    "iso": "PE",
+    "lat": -9.11,
+    "lon": -74.42,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "mudslide",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "El Niño",
+    "Flooding",
+    "Landslide"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Peru?",
+    "How could Peru’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "99af495fec1e",
+   "title": "Severe storm to cause major holiday disruption in the US",
+   "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
+   "link": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-22T19:30:55.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heavy rain",
+      "flood",
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "How could United States’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "df3d0e152e32",
+   "title": "A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback",
+   "summary": "After the storm drowned the mirliton vines that once flourished throughout the city, residents are working to keep the vegetable, and tradition, alive",
+   "link": "https://www.theguardian.com/environment/2026/dec/23/mirliton-squash-new-orleans-hurricane-katrina",
+   "source": "The Guardian",
+   "published": "2026-12-23T15:00:37.000Z",
+   "place": {
+    "name": "New Orleans",
+    "country": "United States",
+    "iso": "US",
+    "lat": 29.95,
+    "lon": -90.07,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "hurricane",
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "urban"
+   ],
+   "terms": [
+    "Tropical storm"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "What challenges does urban growth create in United States?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "b137004d6bff",
+   "title": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
+   "summary": "After moving to Ynys Enlli, off the north Wales coast, we are getting to grips with the isolation of our new life as farmers and custodians of a very special ecosystem",
+   "link": "https://www.theguardian.com/environment/2026/dec/23/bardsey-ynys-enlli-wales-christmas-georgina-rannard-gwyndaf-hughes-aoe",
+   "source": "The Guardian",
+   "published": "2026-12-23T09:00:28.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "coast",
+      "ecosystem"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Ecosystem",
+    "Rural"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "50d3954eb49b",
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-23T14:58:02.000Z",
+   "place": {
+    "name": "Cuba",
+    "country": "Cuba",
+    "iso": "CU",
+    "lat": 21.63,
+    "lon": -78.91,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "econom"
+     ],
+     "P": [
+      "sanction",
+      "military"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [
+    "Sanctions"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 4.9,
+   "alsoIn": []
+  },
+  {
+   "id": "cf321aa2aa85",
+   "title": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
+   "summary": "Thrive Fleetwood, a community-led initiative, has seen the number of A&amp;E attendances for mental health in under-16s in the Lancashire town drop by 59%",
+   "link": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
+   "source": "The Guardian",
+   "published": "2026-12-23T12:39:47.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health",
+      "children",
+      "communit"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in the places involved?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "954bf28b3068",
+   "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+   "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+   "source": "The Guardian",
+   "published": "2026-12-23T11:00:30.000Z",
+   "place": {
+    "name": "California",
+    "country": "United States",
+    "iso": "US",
+    "lat": 37,
+    "lon": -120,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "temperature"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "How could United States’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "8bbbf5b80d68",
+   "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
+   "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "source": "The Guardian",
+   "published": "2026-12-23T06:42:29.000Z",
+   "place": {
+    "name": "Sydney, Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -33.87,
+    "lon": 151.21,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heatwave",
+      "heavy rain",
+      "temperature"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "resources"
+   ],
+   "terms": [
+    "Extreme weather",
+    "Heatwave",
+    "Wildfire"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "2cf87516572a",
+   "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+   "summary": "Debate on move-on laws delayed as Coalition plan to ram through six pieces of legislation before Christmas falters",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+   "source": "The Guardian",
+   "published": "2026-12-23T02:50:06.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "labor"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": true,
+   "score": 4.6,
+   "alsoIn": []
+  },
+  {
+   "id": "566f2c62cbd6",
+   "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+   "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF)&nbsp;warned on Tuesday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+   "source": "UN News",
+   "published": "2026-12-22T12:00:00.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "S"
+    ],
+    "why": {
+     "P": [
+      "un",
+      "war"
+     ],
+     "S": [
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Ukraine?"
+   ],
+   "conflict": true,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "1260ed503070",
+   "title": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
+   "summary": "That nice bit of fish inside your puff pastry? It’s actually factory-farmed, dyed pink and bathed in chemicals. Time to take a stand",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
+   "source": "The Guardian",
+   "published": "2026-12-23T15:31:30.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "factory",
+      "farm"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "8945cd791ffb",
+   "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end",
+   "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "source": "The Guardian",
+   "published": "2026-12-23T14:22:17.000Z",
+   "place": {
+    "name": "Iran",
+    "country": "Iran",
+    "iso": "IR",
+    "lat": 32.53,
+    "lon": 54.44,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "price",
+      "prices",
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels",
+    "Inflation"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "a19f99876d46",
+   "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+   "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied",
+   "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+   "source": "The Guardian",
+   "published": "2026-12-22T18:01:51.000Z",
+   "place": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.9,
+    "lon": 35.2,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "government",
+      "minister",
+      "un"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Aid"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Palestine?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 3.6,
+   "alsoIn": []
+  },
+  {
+   "id": "fa77109590d5",
+   "title": "US homeland security orders Somali refugees to leave country or be deported",
+   "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+   "source": "The Guardian",
+   "published": "2026-12-23T00:55:17.000Z",
+   "place": {
+    "name": "Somalia",
+    "country": "Somalia",
+    "iso": "SO",
+    "lat": 4.74,
+    "lon": 45.68,
+    "precision": "country",
+    "confidence": 0.6,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "cb201eb7d685",
+   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+   "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+   "source": "UN News",
+   "published": "2026-12-23T12:00:00.000Z",
+   "place": {
+    "name": "Kenya",
+    "country": "Kenya",
+    "iso": "KE",
+    "lat": 0.6,
+    "lon": 37.8,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Kenya?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 3,
+   "alsoIn": []
+  }
+ ]
+}
