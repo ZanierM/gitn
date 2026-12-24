@@ -1,0 +1,1077 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T15:49:49.381Z",
+ "count": 25,
+ "stories": [
+  {
+   "id": "db6d05954cc2",
+   "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+   "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful",
+   "link": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+   "source": "The Guardian",
+   "published": "2026-12-24T14:00:26.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "biodiversity",
+      "conservation",
+      "nature"
+     ],
+     "S": [
+      "housing"
+     ],
+     "E": [
+      "labour"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems",
+    "urban"
+   ],
+   "terms": [
+    "Biodiversity",
+    "Conservation"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "What challenges does urban growth create in United Kingdom?"
+   ],
+   "conflict": false,
+   "score": 10.3,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "e970f73067ac",
+   "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+   "source": "UN News",
+   "published": "2026-12-24T12:00:00.000Z",
+   "place": {
+    "name": "Sudan",
+    "country": "Sudan",
+    "iso": "SD",
+    "lat": 15.97,
+    "lon": 29.91,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "vaccin",
+      "health",
+      "children"
+     ],
+     "P": [
+      "un",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What does this story suggest about quality of life in Sudan?"
+   ],
+   "conflict": true,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "17b61290fdd9",
+   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked",
+   "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+   "source": "The Guardian",
+   "published": "2026-12-24T15:23:55.000Z",
+   "place": {
+    "name": "Bolivia",
+    "country": "Bolivia",
+    "iso": "BO",
+    "lat": -16.68,
+    "lon": -64.7,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "river",
+      "el niño"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "El Niño",
+    "Flooding",
+    "Natural resources"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Bolivia?",
+    "How could Bolivia’s level of development affect how well it responds?"
+   ],
+   "conflict": true,
+   "score": 6.7,
+   "alsoIn": []
+  },
+  {
+   "id": "44f4d2cce216",
+   "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+   "summary": "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume",
+   "link": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+   "source": "The Guardian",
+   "published": "2026-12-24T12:00:23.000Z",
+   "place": {
+    "name": "Mexico",
+    "country": "Mexico",
+    "iso": "MX",
+    "lat": 23.92,
+    "lon": -102.15,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "P"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "wildlife"
+     ],
+     "P": [
+      "border"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "ecosystems",
+    "geopolitics"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Mexico?",
+    "Which human activities are putting pressure on this environment?"
+   ],
+   "conflict": false,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "5b8b42226a13",
+   "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+   "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+   "source": "UN News",
+   "published": "2026-12-24T12:00:00.000Z",
+   "place": {
+    "name": "Yemen",
+    "country": "Yemen",
+    "iso": "YE",
+    "lat": 15.94,
+    "lon": 47.52,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "health"
+     ],
+     "P": [
+      "un",
+      "conflict"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What does this story suggest about quality of life in Yemen?"
+   ],
+   "conflict": false,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "305864888c17",
+   "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
+   "summary": "Prime minister also thanks emergency services, military, healthcare and charity workers",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
+   "source": "The Guardian",
+   "published": "2026-12-24T06:17:25.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "cost-of-living",
+      "workers"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [
+    "Cost of living"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in the places involved?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": true,
+   "score": 5.6,
+   "alsoIn": []
+  },
+  {
+   "id": "3d18ecb4e81b",
+   "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+   "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+   "source": "The Guardian",
+   "published": "2026-12-24T12:00:22.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "ocean",
+      "whale",
+      "environment"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.9,
+   "alsoIn": []
+  },
+  {
+   "id": "7a51f6173457",
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T13:07:54.000Z",
+   "place": {
+    "name": "Peru",
+    "country": "Peru",
+    "iso": "PE",
+    "lat": -9.11,
+    "lon": -74.42,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heavy rain",
+      "landslide"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Landslide"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Peru?",
+    "How could Peru’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "09c6176222c5",
+   "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
+   "summary": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them",
+   "link": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
+   "source": "The Guardian",
+   "published": "2026-12-18T11:00:08.000Z",
+   "place": {
+    "name": "Honduras",
+    "country": "Honduras",
+    "iso": "HN",
+    "lat": 14.83,
+    "lon": -86.62,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "education",
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Honduras?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "e390ab9a344c",
+   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+   "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say",
+   "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+   "source": "The Guardian",
+   "published": "2026-12-18T09:00:02.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee",
+      "asylum"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Asylum seeker",
+    "Migration",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "2adf69a11fc3",
+   "title": "US and China agree to extend trade truce by six months",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T14:25:11.000Z",
+   "place": {
+    "name": "Beijing, China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 39.91,
+    "lon": 116.4,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "trade"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "3692befe39e5",
+   "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+   "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+   "source": "The Guardian",
+   "published": "2026-12-24T15:00:27.000Z",
+   "place": {
+    "name": "Washington, United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "9e532a91c6f1",
+   "title": "Could bacteria found on a mango tree help clean up air pollution?",
+   "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city",
+   "link": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
+   "source": "The Guardian",
+   "published": "2026-12-21T12:00:34.000Z",
+   "place": {
+    "name": "Medellín, Colombia",
+    "country": "Colombia",
+    "iso": "CO",
+    "lat": 6.25,
+    "lon": -75.56,
+    "precision": "place",
+    "confidence": 0.525,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "pollution",
+      "pollut"
+     ]
+    }
+   },
+   "topics": [
+    "urban"
+   ],
+   "terms": [
+    "Pollution"
+   ],
+   "questions": [
+    "What challenges does urban growth create in Colombia?",
+    "How could this city become more sustainable?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "be4005ef9027",
+   "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+   "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+   "source": "UN News",
+   "published": "2026-12-23T12:00:00.000Z",
+   "place": {
+    "name": "New York, United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 40.71,
+    "lon": -74,
+    "precision": "place",
+    "confidence": 0.275,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "un",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in United States?"
+   ],
+   "conflict": true,
+   "score": 4.1,
+   "alsoIn": []
+  },
+  {
+   "id": "46c4473433f9",
+   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+   "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T14:22:48.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "gas",
+      "shares"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "f387889ea2b7",
+   "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+   "summary": "Thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+   "source": "The Guardian",
+   "published": "2026-12-24T14:32:05.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heavy rain",
+      "storm"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in United States and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": [
+    "BBC News"
+   ]
+  },
+  {
+   "id": "bbf6ac67d0f9",
+   "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+   "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-23T14:08:12.000Z",
+   "place": {
+    "name": "Kyiv, Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 50.45,
+    "lon": 30.52,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "school"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Ukraine?"
+   ],
+   "conflict": true,
+   "score": 3.6,
+   "alsoIn": []
+  },
+  {
+   "id": "ef40ee7aea42",
+   "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+   "summary": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder",
+   "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+   "source": "The Guardian",
+   "published": "2026-12-23T16:12:28.000Z",
+   "place": {
+    "name": "Israel",
+    "country": "Israel",
+    "iso": "IL",
+    "lat": 31.45,
+    "lon": 35,
+    "precision": "country",
+    "confidence": 0.9,
+    "also": [
+     "Palestine"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "import"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3.6,
+   "alsoIn": []
+  },
+  {
+   "id": "6a03546e1bea",
+   "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+   "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire",
+   "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+   "source": "The Guardian",
+   "published": "2026-12-24T14:00:27.000Z",
+   "place": {
+    "name": "Melbourne, Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -37.81,
+    "lon": 144.96,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "trade"
+     ]
+    }
+   },
+   "topics": [
+    "urban",
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "What challenges does urban growth create in Australia?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "b96d32e84c1c",
+   "title": "UN80: What’s changed, what’s next and why UN reform matters",
+   "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169052",
+   "source": "UN News",
+   "published": "2026-12-22T12:00:00.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "policy",
+      "un"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in the places involved?"
+   ],
+   "conflict": false,
+   "score": 3.4,
+   "alsoIn": []
+  },
+  {
+   "id": "b75493792f33",
+   "title": "The doctor taking on India's healthcare giants to save children",
+   "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+   "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-23T22:54:43.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.9,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "health",
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in India?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "f2c77c35c20b",
+   "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+   "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse",
+   "link": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+   "source": "The Guardian",
+   "published": "2026-12-24T11:45:47.000Z",
+   "place": {
+    "name": "Norway",
+    "country": "Norway",
+    "iso": "NO",
+    "lat": 61.5,
+    "lon": 9.5,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "toxic"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [
+    "Pollution"
+   ],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in Norway and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "112bf6b0ef05",
+   "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+   "summary": "Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches",
+   "link": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island",
+   "source": "The Guardian",
+   "published": "2026-12-24T09:00:01.000Z",
+   "place": {
+    "name": "Antarctica",
+    "country": "Antarctica",
+    "iso": "AQ",
+    "lat": -84.68,
+    "lon": 83.04,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "antarctic"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in Antarctica and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "f8ed9ceaedef",
+   "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+   "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "source": "The Guardian",
+   "published": "2026-12-23T20:55:41.000Z",
+   "place": {
+    "name": "Somalia",
+    "country": "Somalia",
+    "iso": "SO",
+    "lat": 4.74,
+    "lon": 45.68,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Migration",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "1ae2b6b8a99d",
+   "title": "Death toll from Nepal flood disaster rises to 4,568",
+   "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+   "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568",
+   "source": "Al Jazeera",
+   "published": "2026-12-24T08:57:40.000Z",
+   "place": {
+    "name": "Nepal",
+    "country": "Nepal",
+    "iso": "NP",
+    "lat": 28.26,
+    "lon": 83.95,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding",
+    "Hazard"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Nepal?",
+    "How could Nepal’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  }
+ ]
+}
