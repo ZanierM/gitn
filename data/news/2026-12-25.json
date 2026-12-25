@@ -1,0 +1,931 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T15:54:06.373Z",
+ "count": 21,
+ "stories": [
+  {
+   "id": "6b2f25790700",
+   "title": "China warns of global economic chaos over US chip law",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T14:01:20.000Z",
+   "place": {
+    "name": "China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 36.76,
+    "lon": 103.35,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "trade"
+     ],
+     "P": [
+      "law",
+      "legislation",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 8,
+   "alsoIn": []
+  },
+  {
+   "id": "7eae0a5f76de",
+   "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+   "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat",
+   "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+   "source": "The Guardian",
+   "published": "2026-12-25T12:00:53.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "toxic",
+      "lake"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "Pollution"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in United States?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "e2f5c9ea3b4d",
+   "title": "Life on $3 a month: Uganda’s refugees describe daily struggle as aid runs dry",
+   "summary": "The country that houses 2 million refugees can only offer dwindling amounts of assistance, leaving people with little food, soap, sugar or cooking oil",
+   "link": "https://www.theguardian.com/global-development/2026/dec/22/life-on-3-a-month-ugandas-refugees-describe-daily-struggle-as-aid-runs-dry",
+   "source": "The Guardian",
+   "published": "2026-12-22T10:00:49.000Z",
+   "place": {
+    "name": "Uganda",
+    "country": "Uganda",
+    "iso": "UG",
+    "lat": 1.27,
+    "lon": 32.37,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "resources",
+    "development"
+   ],
+   "terms": [
+    "Aid",
+    "Fossil fuels",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "1172a9602ffd",
+   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+   "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+   "source": "UN News",
+   "published": "2026-12-24T12:00:00.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.625,
+    "also": [
+     "Somalia"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "refugee"
+     ],
+     "P": [
+      "un",
+      "human rights"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Human rights",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7,
+   "alsoIn": []
+  },
+  {
+   "id": "d9fd5ad32c75",
+   "title": "Yemen: Women forced into roadside births amid funding cuts",
+   "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+   "source": "UN News",
+   "published": "2026-12-25T12:00:00.000Z",
+   "place": {
+    "name": "Yemen",
+    "country": "Yemen",
+    "iso": "YE",
+    "lat": 15.94,
+    "lon": 47.52,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "humanitarian",
+      "women"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "migration"
+   ],
+   "terms": [
+    "Displacement",
+    "Humanitarian crisis",
+    "Infrastructure"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Yemen?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": true,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "dd8e342756b6",
+   "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
+   "summary": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
+   "source": "The Guardian",
+   "published": "2026-12-25T11:00:51.000Z",
+   "place": {
+    "name": "London, United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "precision": "place",
+    "confidence": 0.275,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "air quality"
+     ],
+     "S": [
+      "health"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "resources"
+   ],
+   "terms": [
+    "Pollution"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in United Kingdom?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "febdabda6745",
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T01:21:15.000Z",
+   "place": {
+    "name": "Connecticut",
+    "country": "United States",
+    "iso": "US",
+    "lat": 41.6,
+    "lon": -72.7,
+    "precision": "place",
+    "confidence": 0.6375,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "How could United States’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "a317847fd66d",
+   "title": "Couple told to move caravan parked outside their flood-wrecked home",
+   "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+   "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T18:33:42.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in the places involved?",
+    "How could the places involved’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "ce44b299597a",
+   "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+   "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave",
+   "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+   "source": "The Guardian",
+   "published": "2026-12-25T08:50:57.000Z",
+   "place": {
+    "name": "New South Wales",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -32,
+    "lon": 147,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heatwave",
+      "antarctic"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Extreme weather",
+    "Heatwave"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "How could Australia’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "56be1ab1f420",
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T15:02:20.000Z",
+   "place": {
+    "name": "Beijing, China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 39.91,
+    "lon": 116.4,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "export",
+      "supply chain",
+      "industr"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Supply chain",
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "0fca78cc3f7a",
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-24T23:14:26.000Z",
+   "place": {
+    "name": "Kinshasa, Democratic Republic of the Congo",
+    "country": "Democratic Republic of the Congo",
+    "iso": "CD",
+    "lat": -4.33,
+    "lon": 15.31,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Democratic Republic of the Congo?",
+    "How could Democratic Republic of the Congo’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "d7fd03b18ee5",
+   "title": "Trump administration to scrap rules around preventing methane emissions",
+   "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+   "source": "The Guardian",
+   "published": "2026-12-24T13:00:25.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "emission"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Carbon emissions"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in the places involved?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "996529db433a",
+   "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+   "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+   "source": "UN News",
+   "published": "2026-12-24T12:00:00.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 0.9,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "children",
+      "communit",
+      "villag"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [
+    "Rural"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Ukraine?"
+   ],
+   "conflict": true,
+   "score": 4,
+   "alsoIn": []
+  },
+  {
+   "id": "14c54fed7327",
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T10:04:12.000Z",
+   "place": {
+    "name": "Sudan",
+    "country": "Sudan",
+    "iso": "SD",
+    "lat": 15.97,
+    "lon": 29.91,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Ethiopia"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "border",
+      "army"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Sudan?"
+   ],
+   "conflict": true,
+   "score": 3.6,
+   "alsoIn": []
+  },
+  {
+   "id": "f9d4e8fb443f",
+   "title": "Christmas is becoming a luxury for too many Africans",
+   "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T08:06:18.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "GDP"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "9f8b21e5c6b3",
+   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+   "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T09:14:22.000Z",
+   "place": {
+    "name": "Christmas Island",
+    "country": "Christmas Island",
+    "iso": "CX",
+    "lat": -10.42,
+    "lon": 105.68,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "migra"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "1730035b3c83",
+   "title": "We can be heroes: the inspiring people we met around the world in 2026",
+   "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out",
+   "link": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+   "source": "The Guardian",
+   "published": "2026-12-25T13:00:53.000Z",
+   "place": {
+    "name": "Sierra Leone",
+    "country": "Sierra Leone",
+    "iso": "SL",
+    "lat": 8.57,
+    "lon": -11.79,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": [
+     "Kenya"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "conservation"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [
+    "Conservation"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "a65d921c9a5a",
+   "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+   "summary": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs",
+   "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+   "source": "The Guardian",
+   "published": "2026-12-25T05:00:43.000Z",
+   "place": {
+    "name": "Nepal",
+    "country": "Nepal",
+    "iso": "NP",
+    "lat": 28.26,
+    "lon": 83.95,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Nepal?",
+    "How could Nepal’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "775991a0c037",
+   "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+   "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T12:20:19.000Z",
+   "place": {
+    "name": "Somalia",
+    "country": "Somalia",
+    "iso": "SO",
+    "lat": 4.74,
+    "lon": 45.68,
+    "precision": "country",
+    "confidence": 0.6,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee"
+     ]
+    }
+   },
+   "topics": [
+    "migration"
+   ],
+   "terms": [
+    "Migration",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What are the impacts on the places people leave and the places they move to?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "fcdd0930bd9c",
+   "title": "A Christmas of grief for Venezuela families six months after earthquake",
+   "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T08:46:24.000Z",
+   "place": {
+    "name": "Venezuela",
+    "country": "Venezuela",
+    "iso": "VE",
+    "lat": 7.12,
+    "lon": -66.18,
+    "precision": "country",
+    "confidence": 0.9,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "earthquake"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Earthquake"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Venezuela?",
+    "How could Venezuela’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "32170e86948b",
+   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+   "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash",
+   "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+   "source": "The Guardian",
+   "published": "2026-12-25T08:00:47.000Z",
+   "place": {
+    "name": "Italy",
+    "country": "Italy",
+    "iso": "IT",
+    "lat": 43.49,
+    "lon": 12.3,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "tax"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Italy?"
+   ],
+   "conflict": false,
+   "score": 3.2,
+   "alsoIn": []
+  }
+ ]
+}
