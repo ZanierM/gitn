@@ -1,0 +1,1090 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T19:19:02.909Z",
+ "count": 24,
+ "stories": [
+  {
+   "id": "85c6c2d5e273",
+   "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
+   "summary": "A Guardian investigation has found dangerous chemicals in hair samples from vineyard staff and local residents",
+   "link": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
+   "source": "The Guardian",
+   "published": "2026-12-23T07:00:25.000Z",
+   "place": {
+    "name": "South Africa",
+    "country": "South Africa",
+    "iso": "ZA",
+    "lat": -28.97,
+    "lon": 25.19,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "workers",
+      "invest",
+      "farm"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 8.1,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "35654073ee8c",
+   "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+   "summary": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI",
+   "link": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+   "source": "The Guardian",
+   "published": "2026-12-28T12:00:20.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "nature"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "economy"
+   ],
+   "terms": [
+    "Climate change"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 8.1,
+   "alsoIn": []
+  },
+  {
+   "id": "bc5f4fa0c236",
+   "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+   "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+   "source": "UN News",
+   "published": "2026-12-27T12:00:00.000Z",
+   "place": {
+    "name": "South Sudan",
+    "country": "South Sudan",
+    "iso": "SS",
+    "lat": 7.31,
+    "lon": 30.25,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "famine",
+      "hunger",
+      "humanitarian"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Extreme weather",
+    "Famine",
+    "Food security",
+    "Humanitarian crisis"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in South Sudan?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 8,
+   "alsoIn": []
+  },
+  {
+   "id": "10b07c6eda01",
+   "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+   "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+   "source": "The Guardian",
+   "published": "2026-12-27T06:21:25.000Z",
+   "place": {
+    "name": "Queensland",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -22,
+    "lon": 144,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "bushfire",
+      "cyclone",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "resources"
+   ],
+   "terms": [
+    "Tropical storm",
+    "Wildfire"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 8,
+   "alsoIn": []
+  },
+  {
+   "id": "6233a9362214",
+   "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+   "summary": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
+   "link": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T16:58:49.000Z",
+   "place": {
+    "name": "Darfur",
+    "country": "Sudan",
+    "iso": "SD",
+    "lat": 13.5,
+    "lon": 24,
+    "precision": "place",
+    "confidence": 0.9750000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac",
+      "malnutri",
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "development",
+    "resources"
+   ],
+   "terms": [
+    "Displacement",
+    "Food security"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "What does this story suggest about quality of life in Sudan?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "893f210d41dd",
+   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe",
+   "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+   "source": "The Guardian",
+   "published": "2026-12-28T09:56:40.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate",
+      "flood",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "climate"
+   ],
+   "terms": [
+    "Climate change",
+    "Extreme weather",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in the places involved?",
+    "Is this story about the causes of climate change, its effects, or responses to it?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "cfbd8db5233e",
+   "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+   "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+   "source": "UN News",
+   "published": "2026-12-27T12:00:00.000Z",
+   "place": {
+    "name": "Ecuador",
+    "country": "Ecuador",
+    "iso": "EC",
+    "lat": -1.44,
+    "lon": -78.39,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "heavy rain",
+      "el niño"
+     ],
+     "E": [
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "El Niño",
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": []
+  },
+  {
+   "id": "e8145dd4002c",
+   "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+   "summary": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T17:00:00.000Z",
+   "place": {
+    "name": "Greece",
+    "country": "Greece",
+    "iso": "GR",
+    "lat": 39.46,
+    "lon": 22.57,
+    "precision": "country",
+    "confidence": 0.7,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "S"
+    ],
+    "why": {
+     "P": [
+      "minister",
+      "policy",
+      "border"
+     ],
+     "S": [
+      "migra"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Asylum seeker",
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 7.4,
+   "alsoIn": []
+  },
+  {
+   "id": "8e789c6c2275",
+   "title": "UN envoy urges stronger protection for children caught in armed conflict",
+   "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+   "source": "UN News",
+   "published": "2026-12-28T12:00:00.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "S"
+    ],
+    "why": {
+     "P": [
+      "un",
+      "conflict",
+      "war"
+     ],
+     "S": [
+      "children"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": true,
+   "score": 6.9,
+   "alsoIn": []
+  },
+  {
+   "id": "dbf991f6e4b9",
+   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+   "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration",
+   "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+   "source": "The Guardian",
+   "published": "2026-12-27T11:27:19.000Z",
+   "place": {
+    "name": "Nigeria",
+    "country": "Nigeria",
+    "iso": "NG",
+    "lat": 9.59,
+    "lon": 8.08,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "P"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "cost of living"
+     ],
+     "P": [
+      "president",
+      "election",
+      "vote"
+     ]
+    }
+   },
+   "topics": [
+    "economy",
+    "geopolitics"
+   ],
+   "terms": [
+    "Cost of living",
+    "Energy security"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "7cdaceba2a26",
+   "title": "US northeast braces for another powerful winter storm",
+   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+   "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-27T22:04:40.000Z",
+   "place": {
+    "name": "Philadelphia, United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.95,
+    "lon": -75.16,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "urban"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "What challenges does urban growth create in United States?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "ef26e30e680f",
+   "title": "Beavers and their baby create new wetland habitat",
+   "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+   "link": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-27T07:14:48.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "drought",
+      "habitat"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "ecosystems"
+   ],
+   "terms": [
+    "Drought",
+    "Ecosystem",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in the places involved?",
+    "Which human activities are putting pressure on this environment?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "fddd4c673458",
+   "title": "12 reasons to be optimistic about global health in 2027",
+   "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+   "source": "UN News",
+   "published": "2026-12-28T12:00:00.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "health"
+     ],
+     "P": [
+      "un",
+      "conflict"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "geopolitics"
+   ],
+   "terms": [
+    "Hazard"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in the places involved?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 5.9,
+   "alsoIn": []
+  },
+  {
+   "id": "001932d87db1",
+   "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
+   "summary": "Several inches of rain, strong winds and flooding forecast across wide swath from North Carolina to Maine",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+   "source": "The Guardian",
+   "published": "2026-12-28T16:11:20.000Z",
+   "place": {
+    "name": "North Carolina",
+    "country": "United States",
+    "iso": "US",
+    "lat": 35.6,
+    "lon": -79.4,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heavy rain",
+      "flood",
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "resources"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "ce042d733476",
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-27T13:34:38.000Z",
+   "place": {
+    "name": "Bolivia",
+    "country": "Bolivia",
+    "iso": "BO",
+    "lat": -16.68,
+    "lon": -64.7,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "heatwave",
+      "el niño",
+      "temperature"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "El Niño",
+    "Extreme weather",
+    "Heatwave"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Bolivia?",
+    "How could Bolivia’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5.5,
+   "alsoIn": []
+  },
+  {
+   "id": "268581207740",
+   "title": "Escalating violence forces thousands to flee in Sudan",
+   "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+   "source": "UN News",
+   "published": "2026-12-27T12:00:00.000Z",
+   "place": {
+    "name": "Sudan",
+    "country": "Sudan",
+    "iso": "SD",
+    "lat": 15.97,
+    "lon": 29.91,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S",
+     "P"
+    ],
+    "why": {
+     "S": [
+      "population"
+     ],
+     "P": [
+      "un",
+      "conflict",
+      "militar"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "migration"
+   ],
+   "terms": [
+    "Population growth",
+    "Quality of life"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": true,
+   "score": 5.4,
+   "alsoIn": []
+  },
+  {
+   "id": "504b0ca31597",
+   "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+   "summary": "Researchers and activists have secured important victories despite a president set on removing protections",
+   "link": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+   "source": "The Guardian",
+   "published": "2026-12-28T13:00:22.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "environment"
+     ],
+     "E": [
+      "import"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 5.4,
+   "alsoIn": []
+  },
+  {
+   "id": "93e9c341a761",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-28T08:29:23.000Z",
+   "place": {
+    "name": "China",
+    "country": "China",
+    "iso": "CN",
+    "lat": 36.76,
+    "lon": 103.35,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "export"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "f540fec10f9a",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-27T08:33:11.000Z",
+   "place": {
+    "name": "Cuba",
+    "country": "Cuba",
+    "iso": "CU",
+    "lat": 21.63,
+    "lon": -78.91,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "un",
+      "military",
+      "regime"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Cuba?"
+   ],
+   "conflict": true,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "dfeee4ca7ebb",
+   "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+   "summary": "The diplomatic row comes amid escalating fighting along the border between the two countries.",
+   "link": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-28T06:34:34.000Z",
+   "place": {
+    "name": "Ethiopia",
+    "country": "Ethiopia",
+    "iso": "ET",
+    "lat": 8.61,
+    "lon": 39.61,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "Sudan"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "diplomat",
+      "border",
+      "war"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Ethiopia?"
+   ],
+   "conflict": true,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "d161a1248c81",
+   "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
+   "summary": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourism",
+   "link": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
+   "source": "The Guardian",
+   "published": "2026-12-26T10:00:20.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "women"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Tourism"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "06299d0f7d17",
+   "title": "London has had biggest exodus of residents among global capitals, says OECD",
+   "summary": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8m people to other parts of UK",
+   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+   "source": "The Guardian",
+   "published": "2026-12-28T18:57:26.000Z",
+   "place": {
+    "name": "London, United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 51.51,
+    "lon": -0.13,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom"
+     ]
+    }
+   },
+   "topics": [
+    "urban",
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "What challenges does urban growth create in United Kingdom?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "53772bf4d5bf",
+   "title": "Extreme snowfall kills at least nine in Kashmir region",
+   "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption",
+   "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+   "source": "The Guardian",
+   "published": "2026-12-28T09:36:50.000Z",
+   "place": {
+    "name": "Kashmir",
+    "country": "India",
+    "iso": "IN",
+    "lat": 34.1,
+    "lon": 74.8,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "avalanche"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [],
+   "questions": [
+    "What might the primary and secondary effects of this event be in India?",
+    "How could India’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "f585f50b2182",
+   "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+   "summary": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+   "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike",
+   "source": "Al Jazeera",
+   "published": "2026-12-28T16:35:06.000Z",
+   "place": {
+    "name": "Cuba",
+    "country": "Cuba",
+    "iso": "CU",
+    "lat": 21.63,
+    "lon": -78.91,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "military",
+      "geopolit"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in Cuba and elsewhere?"
+   ],
+   "conflict": true,
+   "score": 3.4,
+   "alsoIn": []
+  }
+ ]
+}
