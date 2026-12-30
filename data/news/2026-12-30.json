@@ -1,0 +1,777 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T16:23:51.497Z",
+ "count": 18,
+ "stories": [
+  {
+   "id": "21a343588818",
+   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+   "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+   "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T09:16:55.000Z",
+   "place": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.9,
+    "lon": 35.2,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "S"
+    ],
+    "why": {
+     "En": [
+      "heavy rain",
+      "flood"
+     ],
+     "S": [
+      "displac"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Displacement",
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Palestine?",
+    "What are the push and pull factors in this story?"
+   ],
+   "conflict": false,
+   "score": 7.8,
+   "alsoIn": [],
+   "featured": true
+  },
+  {
+   "id": "7d8723411f16",
+   "title": "Wildlife shelter to honour farmer",
+   "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-29T08:11:52.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "wildlife"
+     ],
+     "E": [
+      "farm"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "ecosystems"
+   ],
+   "terms": [
+    "Rural"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Which human activities are putting pressure on this environment?"
+   ],
+   "conflict": false,
+   "score": 6.8,
+   "alsoIn": []
+  },
+  {
+   "id": "062fdc500cb8",
+   "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+   "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
+   "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T14:26:40.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "tariff",
+      "jobs",
+      "manufactur"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Tariff"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 6.3,
+   "alsoIn": []
+  },
+  {
+   "id": "d8dd890f2af1",
+   "title": "Sudan: WFP reaches fewer people as funding falls short",
+   "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.&nbsp;",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+   "source": "UN News",
+   "published": "2026-12-29T12:00:00.000Z",
+   "place": {
+    "name": "Sudan",
+    "country": "Sudan",
+    "iso": "SD",
+    "lat": 15.97,
+    "lon": 29.91,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "famine"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "Famine"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Sudan?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 6.2,
+   "alsoIn": []
+  },
+  {
+   "id": "5dfe900b76ad",
+   "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp;",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+   "source": "UN News",
+   "published": "2026-12-29T12:00:00.000Z",
+   "place": {
+    "name": "Yemen",
+    "country": "Yemen",
+    "iso": "YE",
+    "lat": 15.94,
+    "lon": 47.52,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Palestine"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "displac"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Displacement",
+    "Migration"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "ce0014053d37",
+   "title": "Flooding and power outages as storms hit US coasts",
+   "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+   "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-29T18:15:14.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "How could United States’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5.8,
+   "alsoIn": []
+  },
+  {
+   "id": "bfbf3d32e1a4",
+   "title": "Angola has renovated its neglected cinemas. So why isn’t everyone happy?",
+   "summary": "The oil-dependent African country is aiming to boost its cultural economy, but some question whether the reforms will improve the lives of struggling artists and other citizens",
+   "link": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy",
+   "source": "The Guardian",
+   "published": "2026-12-30T10:00:19.000Z",
+   "place": {
+    "name": "Angola",
+    "country": "Angola",
+    "iso": "AO",
+    "lat": -12.31,
+    "lon": 17.56,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 5.5,
+   "alsoIn": []
+  },
+  {
+   "id": "2719ee251dae",
+   "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+   "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+   "source": "The Guardian",
+   "published": "2026-12-29T23:41:23.000Z",
+   "place": {
+    "name": "California",
+    "country": "United States",
+    "iso": "US",
+    "lat": 37,
+    "lon": -120,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "storm",
+      "coast"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "How could United States’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5.5,
+   "alsoIn": []
+  },
+  {
+   "id": "cc49136c7c5d",
+   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+   "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-30T12:01:59.000Z",
+   "place": {
+    "name": "United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 39.5,
+    "lon": -98.5,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "storm",
+      "weather",
+      "coast"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [
+    "Energy security"
+   ],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in United States and elsewhere?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "39f5731ce1a0",
+   "title": "How raising cows taught city school kids about their food",
+   "summary": "How four city school teenagers raised calves and took them to the abattoir",
+   "link": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-30T07:25:07.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "school"
+     ]
+    }
+   },
+   "topics": [
+    "urban",
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "What challenges does urban growth create in the places involved?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 4.5,
+   "alsoIn": []
+  },
+  {
+   "id": "756ab0c16a71",
+   "title": "Young people have 'important part' in politics",
+   "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+   "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-30T06:38:21.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "import"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "af7437a912bd",
+   "title": "First Thing: UN security council members denounce US attack on Cuba",
+   "summary": "US diplomatically isolated as world powers unite in calling attack on Cuba a breach of international law. Plus, the recruits who say they were tricked into enlisting in Russian military",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
+   "source": "The Guardian",
+   "published": "2026-12-30T13:16:09.000Z",
+   "place": {
+    "name": "Cuba",
+    "country": "Cuba",
+    "iso": "CU",
+    "lat": 21.63,
+    "lon": -78.91,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "law",
+      "diplomat",
+      "un"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in Cuba?"
+   ],
+   "conflict": true,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "682a3d25eb86",
+   "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+   "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+   "source": "The Guardian",
+   "published": "2026-12-30T14:00:25.000Z",
+   "place": {
+    "name": "Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -12.43,
+    "lon": 123.58,
+    "precision": "country",
+    "confidence": 0.9,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "labor",
+      "industr"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "1730035b3c83",
+   "title": "We can be heroes: the inspiring people we met around the world in 2026",
+   "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out",
+   "link": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+   "source": "The Guardian",
+   "published": "2026-12-25T13:00:53.000Z",
+   "place": {
+    "name": "Sierra Leone",
+    "country": "Sierra Leone",
+    "iso": "SL",
+    "lat": 8.57,
+    "lon": -11.79,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": [
+     "Kenya"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "conservation"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [
+    "Conservation"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "6f81e126277f",
+   "title": "Millions in Great Britain risk too-high energy bills if they fail to read meters this week",
+   "summary": "The 4m-plus households on standard tariffs who do not have smart meters are urged to take action",
+   "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
+   "source": "The Guardian",
+   "published": "2026-12-30T16:02:53.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "tariff"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Tariff"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "0eac472c1f59",
+   "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+   "summary": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
+   "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T12:53:38.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "inflation",
+      "jobs",
+      "workers"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Inflation"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "d0dcd0600b43",
+   "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
+   "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+   "source": "The Guardian",
+   "published": "2026-12-29T23:05:41.000Z",
+   "place": {
+    "name": "Sydney, Australia",
+    "country": "Australia",
+    "iso": "AU",
+    "lat": -33.87,
+    "lon": 151.21,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "erupt"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "urban",
+    "economy"
+   ],
+   "terms": [
+    "Volcano"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in Australia?",
+    "What challenges does urban growth create in Australia?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  },
+  {
+   "id": "9e550c2c861f",
+   "title": "Giant hailstones pelt Argentina during severe storm",
+   "summary": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm",
+   "source": "Al Jazeera",
+   "published": "2026-12-30T11:59:18.000Z",
+   "place": {
+    "name": "Argentina",
+    "country": "Argentina",
+    "iso": "AR",
+    "lat": -34.54,
+    "lon": -64.75,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "urban"
+   ],
+   "terms": [],
+   "questions": [
+    "What challenges does urban growth create in Argentina?",
+    "How could this city become more sustainable?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": []
+  }
+ ]
+}
