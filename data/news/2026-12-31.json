@@ -1,0 +1,968 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T16:38:10.671Z",
+ "count": 22,
+ "stories": [
+  {
+   "id": "fdb522b03506",
+   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+   "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+   "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-30T21:31:57.000Z",
+   "place": {
+    "name": "California",
+    "country": "United States",
+    "iso": "US",
+    "lat": 37,
+    "lon": -120,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "flood",
+      "heavy rain",
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "hazards",
+    "resources"
+   ],
+   "terms": [
+    "Flooding"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United States?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 7.5,
+   "alsoIn": [
+    "The Guardian"
+   ],
+   "featured": true
+  },
+  {
+   "id": "741012335f93",
+   "title": "What’s next for the global economy in 2027?",
+   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027",
+   "source": "Al Jazeera",
+   "published": "2026-12-31T09:56:11.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "econom",
+      "debt",
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "development",
+    "resources",
+    "economy"
+   ],
+   "terms": [
+    "Debt",
+    "Fossil fuels"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in the places involved?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 7.3,
+   "alsoIn": []
+  },
+  {
+   "id": "e6dfd82bb15b",
+   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+   "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly",
+   "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+   "source": "The Guardian",
+   "published": "2026-12-31T15:38:06.000Z",
+   "place": {
+    "name": "Spain",
+    "country": "Spain",
+    "iso": "ES",
+    "lat": 40.37,
+    "lon": -3.57,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E",
+     "En"
+    ],
+    "why": {
+     "E": [
+      "prices",
+      "tax"
+     ],
+     "En": [
+      "solar",
+      "renewable"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Renewable energy"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 6.4,
+   "alsoIn": []
+  },
+  {
+   "id": "1e55cb7ff3b3",
+   "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+   "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said&nbsp;in a fresh call for action to save lives at sea.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+   "source": "UN News",
+   "published": "2026-12-31T12:00:00.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "refugee",
+      "migra"
+     ]
+    }
+   },
+   "topics": [
+    "migration",
+    "geopolitics"
+   ],
+   "terms": [
+    "Migration",
+    "Refugee"
+   ],
+   "questions": [
+    "What are the push and pull factors in this story?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": false,
+   "score": 6,
+   "alsoIn": []
+  },
+  {
+   "id": "ed45acccc3dd",
+   "title": "Gaza farmers slowly return to damaged fields",
+   "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+   "source": "UN News",
+   "published": "2026-12-31T12:00:00.000Z",
+   "place": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "iso": "PS",
+    "lat": 31.9,
+    "lon": 35.2,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "farm",
+      "infrastructure"
+     ]
+    }
+   },
+   "topics": [
+    "resources",
+    "geopolitics"
+   ],
+   "terms": [
+    "Infrastructure",
+    "Rural"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "Why does geography (location, borders or resources) matter in this story?"
+   ],
+   "conflict": true,
+   "score": 5.7,
+   "alsoIn": []
+  },
+  {
+   "id": "d6c1112b24b6",
+   "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+   "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+   "source": "The Guardian",
+   "published": "2026-12-30T17:59:14.000Z",
+   "place": {
+    "name": "Florida",
+    "country": "United States",
+    "iso": "US",
+    "lat": 28,
+    "lon": -82,
+    "precision": "place",
+    "confidence": 0.8250000000000001,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "marine",
+      "river",
+      "temperature"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems",
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?"
+   ],
+   "conflict": false,
+   "score": 5.5,
+   "alsoIn": []
+  },
+  {
+   "id": "9c6a4c7d9403",
+   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+   "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "source": "The Guardian",
+   "published": "2026-12-30T08:00:15.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "climate"
+     ]
+    }
+   },
+   "topics": [
+    "climate",
+    "economy"
+   ],
+   "terms": [
+    "Climate change"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": false,
+   "score": 5.5,
+   "alsoIn": []
+  },
+  {
+   "id": "58cb47aa7a8f",
+   "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+   "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades",
+   "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "source": "The Guardian",
+   "published": "2026-12-31T14:46:28.000Z",
+   "place": {
+    "name": "Kashmir",
+    "country": "India",
+    "iso": "IN",
+    "lat": 34.1,
+    "lon": 74.8,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "storm",
+      "avalanche"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Rural"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in India?",
+    "How could India’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5.5,
+   "alsoIn": [
+    "BBC News",
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "ac0bc466c3b7",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-31T07:20:23.000Z",
+   "place": {
+    "name": "Washington, United States",
+    "country": "United States",
+    "iso": "US",
+    "lat": 38.9,
+    "lon": -77.04,
+    "precision": "place",
+    "confidence": 0.5125,
+    "also": [
+     "China"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "jobs",
+      "industr",
+      "market"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "63a850376707",
+   "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+   "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its&nbsp;budget committee reached consensus following many late nights and “gruelling negotiations”.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+   "source": "UN News",
+   "published": "2026-12-31T12:00:00.000Z",
+   "place": null,
+   "global": true,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P",
+     "E"
+    ],
+    "why": {
+     "P": [
+      "negotiat",
+      "general assembly",
+      "un"
+     ],
+     "E": [
+      "budget"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in the places involved?"
+   ],
+   "conflict": false,
+   "score": 5.3,
+   "alsoIn": []
+  },
+  {
+   "id": "a4596e44aa19",
+   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+   "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-31T06:52:41.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "rainfall",
+      "heatwave",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "hazards"
+   ],
+   "terms": [
+    "Extreme weather",
+    "Heatwave"
+   ],
+   "questions": [
+    "What might the primary and secondary effects of this event be in United Kingdom?",
+    "How could United Kingdom’s level of development affect how well it responds?"
+   ],
+   "conflict": false,
+   "score": 5,
+   "alsoIn": []
+  },
+  {
+   "id": "18b5d8e7344f",
+   "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
+   "summary": "Several field trials are under way to explore potential of enhanced rock weathering for carbon storage",
+   "link": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+   "source": "The Guardian",
+   "published": "2026-12-31T06:00:44.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "co2",
+      "carbon",
+      "weather"
+     ]
+    }
+   },
+   "topics": [
+    "climate"
+   ],
+   "terms": [
+    "Carbon emissions"
+   ],
+   "questions": [
+    "Is this story about the causes of climate change, its effects, or responses to it?",
+    "Who are the winners and losers from this in United Kingdom?"
+   ],
+   "conflict": false,
+   "score": 4.8,
+   "alsoIn": []
+  },
+  {
+   "id": "5ca7e747a8fc",
+   "title": "Ukrainians hope for respite ahead of new year ceasefire",
+   "summary": "Russia and Ukraine traded deadly strikes before a two-day ceasefire came into effect over the new year.",
+   "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-31T08:16:11.000Z",
+   "place": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "iso": "UA",
+    "lat": 49.2,
+    "lon": 31.32,
+    "precision": "country",
+    "confidence": 0.25,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "trade"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics",
+    "economy"
+   ],
+   "terms": [
+    "Trade"
+   ],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How does this story show countries being interconnected?"
+   ],
+   "conflict": true,
+   "score": 4.6,
+   "alsoIn": []
+  },
+  {
+   "id": "770f3a03487f",
+   "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+   "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram",
+   "link": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+   "source": "The Guardian",
+   "published": "2026-12-31T14:49:08.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.44999999999999996,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En",
+     "E"
+    ],
+    "why": {
+     "En": [
+      "el niño"
+     ],
+     "E": [
+      "farm",
+      "crop"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "El Niño",
+    "Rural"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.6,
+   "alsoIn": []
+  },
+  {
+   "id": "31d5823e014c",
+   "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+   "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+   "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-31T12:34:04.000Z",
+   "place": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "iso": "GB",
+    "lat": 53.83,
+    "lon": -2.41,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "storm"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 4.3,
+   "alsoIn": []
+  },
+  {
+   "id": "d161a1248c81",
+   "title": "Guides, drivers and naturalists: the women transforming India’s tiger safaris",
+   "summary": "A growing number of women are training in traditionally male roles, bringing a new perspective to traditional tourism",
+   "link": "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists",
+   "source": "The Guardian",
+   "published": "2026-12-26T10:00:20.000Z",
+   "place": {
+    "name": "India",
+    "country": "India",
+    "iso": "IN",
+    "lat": 22.8,
+    "lon": 79.53,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "women"
+     ]
+    }
+   },
+   "topics": [
+    "economy"
+   ],
+   "terms": [
+    "Tourism"
+   ],
+   "questions": [
+    "How does this story show countries being interconnected?",
+    "Who gains and who loses from this economic change?"
+   ],
+   "conflict": false,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "6bf75247522c",
+   "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+   "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+   "source": "The Guardian",
+   "published": "2026-12-31T13:05:51.000Z",
+   "place": {
+    "name": "East Timor",
+    "country": "East Timor",
+    "iso": "TL",
+    "lat": -8.81,
+    "lon": 125.92,
+    "precision": "country",
+    "confidence": 1,
+    "also": [
+     "Australia"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "P",
+    "themes": [
+     "P"
+    ],
+    "why": {
+     "P": [
+      "government",
+      "un",
+      "military"
+     ]
+    }
+   },
+   "topics": [
+    "geopolitics"
+   ],
+   "terms": [],
+   "questions": [
+    "Why does geography (location, borders or resources) matter in this story?",
+    "How might this decision affect ordinary people living in East Timor?"
+   ],
+   "conflict": true,
+   "score": 3.8,
+   "alsoIn": []
+  },
+  {
+   "id": "1627b754ec7f",
+   "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+   "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+   "source": "UN News",
+   "published": "2026-12-30T12:00:00.000Z",
+   "place": {
+    "name": "Democratic Republic of the Congo",
+    "country": "Democratic Republic of the Congo",
+    "iso": "CD",
+    "lat": -2.87,
+    "lon": 23.64,
+    "precision": "country",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "outbreak"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [],
+   "questions": [
+    "What does this story suggest about quality of life in Democratic Republic of the Congo?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "5cfc569d352c",
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape",
+   "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "source": "The Guardian",
+   "published": "2026-12-31T12:00:50.000Z",
+   "place": {
+    "name": "Patagonia",
+    "country": "Argentina",
+    "iso": "AR",
+    "lat": -45,
+    "lon": -69,
+    "precision": "place",
+    "confidence": 1,
+    "also": []
+   },
+   "global": false,
+   "seep": {
+    "primary": "En",
+    "themes": [
+     "En"
+    ],
+    "why": {
+     "En": [
+      "national park"
+     ]
+    }
+   },
+   "topics": [
+    "ecosystems"
+   ],
+   "terms": [
+    "Conservation"
+   ],
+   "questions": [
+    "Which human activities are putting pressure on this environment?",
+    "How could this environment be managed more sustainably?"
+   ],
+   "conflict": true,
+   "score": 3.5,
+   "alsoIn": []
+  },
+  {
+   "id": "9619b3356de8",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-31T12:33:17.000Z",
+   "place": {
+    "name": "Iran",
+    "country": "Iran",
+    "iso": "IR",
+    "lat": 32.53,
+    "lon": 54.44,
+    "precision": "country",
+    "confidence": 0.75,
+    "also": [
+     "United States"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "prices",
+      "oil"
+     ]
+    }
+   },
+   "topics": [
+    "resources"
+   ],
+   "terms": [
+    "Fossil fuels"
+   ],
+   "questions": [
+    "Is this a story about the supply of a resource, the demand for it, or who controls it?",
+    "How could this resource be managed more sustainably?"
+   ],
+   "conflict": false,
+   "score": 3.4,
+   "alsoIn": []
+  },
+  {
+   "id": "421e05739932",
+   "title": "Palestinian-American goes on hunger strike in Israeli detention",
+   "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem",
+   "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+   "source": "The Guardian",
+   "published": "2026-12-31T13:24:24.000Z",
+   "place": {
+    "name": "Israel",
+    "country": "Israel",
+    "iso": "IL",
+    "lat": 31.45,
+    "lon": 35,
+    "precision": "country",
+    "confidence": 0.725,
+    "also": [
+     "Palestine"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "S",
+    "themes": [
+     "S"
+    ],
+    "why": {
+     "S": [
+      "hunger"
+     ]
+    }
+   },
+   "topics": [
+    "development"
+   ],
+   "terms": [
+    "Food security"
+   ],
+   "questions": [
+    "What does this story suggest about quality of life in Israel?",
+    "Which development indicators could you use to measure this problem?"
+   ],
+   "conflict": false,
+   "score": 3.3,
+   "alsoIn": [
+    "Al Jazeera"
+   ]
+  },
+  {
+   "id": "c7773449803b",
+   "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+   "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast",
+   "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "source": "The Guardian",
+   "published": "2026-12-30T22:30:00.000Z",
+   "place": {
+    "name": "Red Sea",
+    "country": "Yemen",
+    "iso": "YE",
+    "lat": 20,
+    "lon": 38.5,
+    "precision": "place",
+    "confidence": 1,
+    "also": [
+     "Saudi Arabia"
+    ]
+   },
+   "global": false,
+   "seep": {
+    "primary": "E",
+    "themes": [
+     "E"
+    ],
+    "why": {
+     "E": [
+      "ports",
+      "airport"
+     ]
+    }
+   },
+   "topics": [],
+   "terms": [],
+   "questions": [
+    "Which SEEP themes does this story cover, and which is most important?",
+    "How might this story affect people in Yemen and elsewhere?"
+   ],
+   "conflict": true,
+   "score": 3.3,
+   "alsoIn": []
+  }
+ ]
+}
